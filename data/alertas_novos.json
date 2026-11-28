@@ -1,83 +1,29 @@
 [
  {
-  "de": 11658,
-  "dia": "2026-11-27",
+  "de": 7161,
+  "dia": "2026-11-28",
+  "extra": "",
+  "item": "CNF–CUN",
+  "para": 6624,
+  "queda": 0.075,
+  "viagem": "BH → Cancún (abril/2027)"
+ },
+ {
+  "de": 4873,
+  "dia": "2026-11-28",
   "extra": "4★",
-  "item": "Grand Park Royal Cancun",
-  "para": 9241,
-  "queda": 0.207,
+  "item": "Fiesta Americana Villas Cancún",
+  "para": 4493,
+  "queda": 0.078,
   "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
  },
  {
-  "de": 6702,
-  "dia": "2026-11-27",
-  "extra": "4★",
-  "item": "Hotel NYX Cancun",
-  "para": 6068,
-  "queda": 0.095,
-  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
- },
- {
-  "de": 12968,
-  "dia": "2026-11-27",
+  "de": 11526,
+  "dia": "2026-11-28",
   "extra": "5★",
   "item": "Hotel Riu Cancun",
-  "para": 11526,
-  "queda": 0.111,
+  "para": 10478,
+  "queda": 0.091,
   "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
- },
- {
-  "de": 6570,
-  "dia": "2026-11-27",
-  "extra": "4★",
-  "item": "Occidental Costa Cancún",
-  "para": 5619,
-  "queda": 0.145,
-  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
- },
- {
-  "de": 7733,
-  "dia": "2026-11-27",
-  "extra": "4★",
-  "item": "Park Royal Beach Cancun",
-  "para": 6523,
-  "queda": 0.156,
-  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
- },
- {
-  "de": 11655,
-  "dia": "2026-11-27",
-  "extra": "4★",
-  "item": "Sunscape Cancun",
-  "para": 9406,
-  "queda": 0.193,
-  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
- },
- {
-  "de": 57240,
-  "dia": "2026-11-27",
-  "extra": "5★",
-  "item": "Impression Isla Mujeres by Hyatt",
-  "para": 52279,
-  "queda": 0.087,
-  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
- },
- {
-  "de": 11846,
-  "dia": "2026-11-27",
-  "extra": "5★",
-  "item": "Mia Reef Isla Mujeres",
-  "para": 10250,
-  "queda": 0.135,
-  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
- },
- {
-  "de": 11117,
-  "dia": "2026-11-27",
-  "extra": "5★",
-  "item": "Privilege Aluxes Isla Mujeres",
-  "para": 9924,
-  "queda": 0.107,
-  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
  }
 ]
