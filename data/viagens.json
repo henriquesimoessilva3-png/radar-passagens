@@ -1,6 +1,15 @@
 {
  "alertas": [
   {
+   "de": 52279,
+   "dia": "2026-11-29",
+   "extra": "5★",
+   "item": "Impression Isla Mujeres by Hyatt",
+   "para": 45460,
+   "queda": 0.13,
+   "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
+  },
+  {
    "de": 7161,
    "dia": "2026-11-28",
    "extra": "",
@@ -127,7 +136,7 @@
    "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
   }
  ],
- "atualizado": "2026-11-28 14:37",
+ "atualizado": "2026-11-29 14:56",
  "itens": {
   "cancun-hotel": {
    "atualizado": "2026-11-28",
@@ -588,7 +597,7 @@
    }
   },
   "cancun-voo": {
-   "atualizado": "2026-11-28",
+   "atualizado": "2026-11-29",
    "fonte": "Google Voos (levantamento de 25/11)",
    "google": {
     "faixa": [
@@ -600,7 +609,8 @@
    "hist": {
     "2026-11-25": 7161,
     "2026-11-26": 7201,
-    "2026-11-28": 6624
+    "2026-11-28": 6624,
+    "2026-11-29": 6624
    },
    "opcoes": [
     {
@@ -623,33 +633,33 @@
     },
     {
      "cias": [
-      "Aeromexico",
-      "LATAM"
+      "Avianca",
+      "Gol"
      ],
-     "duracao": 1175,
+     "duracao": 1355,
      "paradas": 2,
-     "preco": 8608
+     "preco": 6962
     },
     {
      "cias": [
-      "LATAM"
+      "COPA"
      ],
-     "duracao": 1240,
-     "paradas": 2,
-     "preco": 8797
+     "duracao": 657,
+     "paradas": 1,
+     "preco": 7002
     },
     {
      "cias": [
-      "LATAM"
+      "COPA"
      ],
-     "duracao": 1160,
-     "paradas": 2,
-     "preco": 8797
+     "duracao": 636,
+     "paradas": 1,
+     "preco": 7002
     }
    ]
   },
   "mujeres-hotel": {
-   "atualizado": "2026-11-27",
+   "atualizado": "2026-11-29",
    "fonte": "Booking (levantamento de 25/11)",
    "hoteis": {
     "Almare Isla Mujeres": {
@@ -668,20 +678,21 @@
      "avaliacoes": 8517,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxR72T8SJfzj1Tz4znLDrDPbW9IYXT2CqYRrH6pmfgcEHNFRXFGUzVBf3psx0eq-UC7D0rxNyN96wdwDieC0RcrdbJR6Lc3bHvtQ2kcE3OpnBJqKgoNbcA3qiMEiIhqwozt2k=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMXo2XNDJBTPGrIaTvNQ-njrUQO6q75-SWNMUqmmL--j3nI6pGfNUKzavFTX-xqfeW8CJmQJdY-XCuCtAHiEVERHBEg5d2Li3KWPh01W4MaI0hoH_UAuqWeuQ9tPiVWPeqEu8=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.241198,
       "longitude": -86.80473769999999
      },
      "hist": {
       "2026-11-26": 31435,
-      "2026-11-27": 31918
+      "2026-11-27": 31918,
+      "2026-11-29": 32003
      },
      "link": "https://a2.adform.net/C/?bn=46366221;cpdir=https://www.belovedhotels.com/cancun/beloved-playa-mujeres/?partner=5830&utm_medium=gmb&utm_source=google&utm_campaign=gmb-bpm",
      "nota_google": 4.9,
      "oferta": "",
      "token": "ChgIxJL4gLfgqbfhARoLL2cvMXdrNGYzNDEQAQ",
-     "visto": "2026-11-27"
+     "visto": "2026-11-29"
     },
     "Catalonia Grand Costa Mujeres": {
      "destaque": true,
@@ -708,42 +719,44 @@
      "visto": "2026-11-25"
     },
     "Excellence Playa Mujeres": {
-     "avaliacoes": 18492,
+     "avaliacoes": 18523,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLea5IYFjdXwrUne68sznxFtyfeC2wSXyPSsAFv-gR176ZAgyChu21G7AP18JsmyJVOLi3-wzV3kTGHKX847gtQHd2SvCjafXT1XeGlnK5NvZj4PtVM8tX0PBcgolBq0esrUS6JjvInUp3TN=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBwdxvQ4zAW67vEIQ-Zj6OEWJGBQN1d_7J9MBSXudC7aki56OcAKxIhLBAr3lw6MgLO1u-838LzFby77hNH5BQhDaPLfdSOgnNgeN6CrLLYg8LRRwilM-Lrh_KBPbmkW-ACtXGxQ=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.2436202,
       "longitude": -86.8054827
      },
      "hist": {
       "2026-11-26": 28294,
-      "2026-11-27": 27260
+      "2026-11-27": 27260,
+      "2026-11-29": 27750
      },
      "link": "https://www.excellenceresorts.com/cancun/excellence-playa-mujeres/",
      "nota_google": 4.9,
      "oferta": "",
      "token": "ChcIkaCysLudxY9yGgsvZy8xdGQ3cGNrbRAB",
-     "visto": "2026-11-27"
+     "visto": "2026-11-29"
     },
     "Finest Playa Mujeres": {
-     "avaliacoes": 25595,
+     "avaliacoes": 25604,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWdS0OYk4zYkKYSklCZx0JHTri2ZuwzafI82Y0ZJdRXJITEeOhWed54UqL9NEkmA0AlEctKWh3cnX8pP5jhC9TLpiOgNqyfu0c7sRJT7GCafQzWPTa1ZFsD2qzs_PYALS44FlnQ6_tig=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLesWgZtxRsppcKOGBd1jJWGxHXr2xB6DoTxSjNZvvPVO5fYXsdoCSi9PlvtC6C7Iu9yEFbtOKnVitP9TkzuKKteBLm_RyjwizJasiIQE1ErTCuYv35mNiJ2NGRYy5jHl2Vmbqp2vw=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.244564999999998,
       "longitude": -86.806192
      },
      "hist": {
       "2026-11-26": 23918,
-      "2026-11-27": 23044
+      "2026-11-27": 23044,
+      "2026-11-29": 23569
      },
      "link": "https://www.finestresorts.com/cancun/finest-playa-mujeres/",
      "nota_google": 4.9,
      "oferta": "",
      "token": "ChkIyZ3s3YDm_ZF3Gg0vZy8xMWJ0bHJmbXJzEAE",
-     "visto": "2026-11-27"
+     "visto": "2026-11-29"
     },
     "Grand Palladium Select Costa Mujeres": {
      "destaque": true,
@@ -758,10 +771,10 @@
      "visto": "2026-11-25"
     },
     "Impression Isla Mujeres by Hyatt": {
-     "avaliacoes": 466,
+     "avaliacoes": 467,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFnnZR0cP54EJCenT7RamQIZOjzAwwGtN_ncbzdqipve49dOtezWAiFSCW4vrr32gHtqxQWR-Q6PicVyU-HvCo_FPIHrYyefIoh5AhH7NJIN6D703hgr247U_8LIrHSWxUY9f2=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5NnHasWYpTb4QCCwr1SEN-356SS_lgdfUhKMaSQP9B9VguEbG8ZLXzUVA1wuN6b2ZUw9ABpYavztxKwf0zH9VDbLRSfFdmqw73rfZIHBg-POfDWFRHbMrH-Hr_cStD2gtvJ3AY2g66AIz=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.2097961,
       "longitude": -86.7207294
@@ -769,7 +782,8 @@
      "hist": {
       "2026-11-25": 64864,
       "2026-11-26": 57240,
-      "2026-11-27": 52279
+      "2026-11-27": 52279,
+      "2026-11-29": 45460
      },
      "link": "https://www.hyattinclusivecollection.com/en/resorts-hotels/impression-by-secrets/mexico/isla-mujeres/?src=corp_lclb_google_seo_seiim&utm_source=google&utm_medium=organic&utm_campaign=lmr",
      "nota_booking": 9.3,
@@ -777,7 +791,7 @@
      "oferta": "",
      "regiao": "Isla Mujeres · só adultos",
      "token": "ChoIgrHD2pW-oNbTARoNL2cvMTF0OWI1MWZ5ORAB",
-     "visto": "2026-11-27"
+     "visto": "2026-11-29"
     },
     "Majestic Elegance Costa Mujeres": {
      "destaque": true,
@@ -804,23 +818,24 @@
      "visto": "2026-11-25"
     },
     "Mia Reef Isla Mujeres": {
-     "avaliacoes": 8576,
+     "avaliacoes": 8587,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3KY2Ozj9pLN4Jrq8J25FBu23wWtLhP_CuVLjycSE-R6anbMt5KaE_uYnPty3SGIFQ0zMCgoeb_o2hxHAriN5TNGcalHdonXndnQbQz7F1vSwrBpW3XkdwlgTwu7hyA-_SkZo=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2eXgqCqE7T0IvTJkddqmLrM5CnrmcbVVs1n7UvfiSJfNmzzgMMUDVkY3Fi39-oeGekmdiRA7NM0hKmlGmudm8pvYtKMQoDY2ziLHEMNB7HcnJPgyTE6Y3DoySdTfVnLHmTskisoh6EHTdFSzVLNXLgsn_zg0j7B9d-hft4Sh0xQm4AdUku8_4=s287-w287-h192-n-k-no-v1",
      "gps": {
-      "latitude": 21.2631563,
-      "longitude": -86.7487326
+      "latitude": 21.2632044,
+      "longitude": -86.74879969999999
      },
      "hist": {
       "2026-11-26": 11846,
-      "2026-11-27": 10250
+      "2026-11-27": 10250,
+      "2026-11-29": 10165
      },
      "link": "https://www.hotelmiareefislamujeres.com/?partner=8570&utm_source=google&utm_medium=organic&utm_campaign=MyBusiness",
      "nota_google": 4.6,
-     "oferta": "",
+     "oferta": "Great Deal",
      "token": "ChkImPew6LTh-K5GGg0vZy8xMWJ0bXF3Y2I3EAE",
-     "visto": "2026-11-27"
+     "visto": "2026-11-29"
     },
     "Ocean Allure Costa Mujeres": {
      "destaque": true,
@@ -835,10 +850,10 @@
      "visto": "2026-11-25"
     },
     "Privilege Aluxes Isla Mujeres": {
-     "avaliacoes": 5377,
+     "avaliacoes": 5394,
      "destaque": true,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdX4M-zWGdVS6_33OjFPUb_Y-Qvdg81c11IuZNNZROJHWvsvv-O4FbiDYgj8lAd-ZTNJu-2SdLUDuf7TrU3OWfT8MxK9g4f3KE3MPFmilf4EJht3sBsvOEodZ9syIjmX96Rkv6x=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwdHOiAVt0i72mASizTjeaI5Oda45wNrUJD_hLa3__cF4o_lJxDXE1sjF0BdMJofL_TuAyLo9Lhu128B3HEDStz9fiCUEJKE4uqWvdU0sDLFWXB4FWUNBWjLovrmyULj6lSZYW=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.2575678,
       "longitude": -86.750867
@@ -846,7 +861,8 @@
      "hist": {
       "2026-11-25": 18029,
       "2026-11-26": 11117,
-      "2026-11-27": 9924
+      "2026-11-27": 9924,
+      "2026-11-29": 10032
      },
      "link": "https://www.privilegehotels.com/?utm_source=google&utm_medium=mybusiness&utm_campaign=boton",
      "nota_booking": 8.5,
@@ -854,7 +870,7 @@
      "oferta": "",
      "regiao": "Isla Mujeres · só adultos",
      "token": "ChgIyPjoup2Q8PM3GgwvZy8xMmhtY2dxOTgQAQ",
-     "visto": "2026-11-27"
+     "visto": "2026-11-29"
     },
     "Riu Latino Costa Mujeres": {
      "destaque": true,
@@ -893,23 +909,24 @@
      "visto": "2026-11-25"
     },
     "Villa del Palmar Cancun Family Beach Resort & Spa": {
-     "avaliacoes": 6566,
+     "avaliacoes": 6568,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoIieG6VY7dB0OynCA30vL19V4a5G59pXeaHu0OutSsdpxPIHWqYp1CCwzBj02akagY-U8aBGlHcCBgsCBAosmKPFcLgkNsz2gsx48k3haS-WQ9Tkg0t71FpdHXFd73V-OOqJQ=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4QnP0s0jEEmEPr1q7WoY5Z3yr_ONUv31x9omnEEHoKoQ3dbQPPB1_SMS_bK27F0z0v-Ma8vC_vEpGKGTGVLecc3zNEz4SjDAXmK9eULBgD0ausuhFz0AgzzW0uKh3G0sL5ygH=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.231886600000003,
       "longitude": -86.8038502
      },
      "hist": {
       "2026-11-26": 10392,
-      "2026-11-27": 10004
+      "2026-11-27": 10004,
+      "2026-11-29": 10586
      },
      "link": "https://www.villapalmarcancun.com/?partner=8934&utm_source=googlemb&utm_medium=organic&utm_campaign=web_link",
      "nota_google": 4.3,
      "oferta": "",
      "token": "ChcIpqWWj_aPj5VtGgsvZy8xdGZqeGJreRAB",
-     "visto": "2026-11-27"
+     "visto": "2026-11-29"
     }
    }
   }

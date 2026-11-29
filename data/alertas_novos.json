@@ -1,29 +1,11 @@
 [
  {
-  "de": 7161,
-  "dia": "2026-11-28",
-  "extra": "",
-  "item": "CNF–CUN",
-  "para": 6624,
-  "queda": 0.075,
-  "viagem": "BH → Cancún (abril/2027)"
- },
- {
-  "de": 4873,
-  "dia": "2026-11-28",
-  "extra": "4★",
-  "item": "Fiesta Americana Villas Cancún",
-  "para": 4493,
-  "queda": 0.078,
-  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
- },
- {
-  "de": 11526,
-  "dia": "2026-11-28",
+  "de": 52279,
+  "dia": "2026-11-29",
   "extra": "5★",
-  "item": "Hotel Riu Cancun",
-  "para": 10478,
-  "queda": 0.091,
-  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
+  "item": "Impression Isla Mujeres by Hyatt",
+  "para": 45460,
+  "queda": 0.13,
+  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
  }
 ]
