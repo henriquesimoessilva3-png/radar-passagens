@@ -1,10 +1,10 @@
 {
- "cursor_detalhe": 10,
- "cursor_outras": 3,
- "cursor_viagens": 1,
+ "cursor_detalhe": 11,
+ "cursor_outras": 4,
+ "cursor_viagens": 0,
  "uso": {
   "2026-10": 175,
   "2026-11": 216,
-  "2026-12": 16
+  "2026-12": 24
  }
 }
