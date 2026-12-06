@@ -1,11 +1,29 @@
 [
  {
-  "de": 24449,
-  "dia": "2026-12-05",
+  "de": 25759,
+  "dia": "2026-12-06",
   "extra": "5★",
-  "item": "Grand Fiesta Americana Coral Beach",
-  "para": 21846,
-  "queda": 0.106,
-  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
+  "item": "Grand Palladium Select Costa Mujeres",
+  "para": 18586,
+  "queda": 0.278,
+  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
+ },
+ {
+  "de": 33731,
+  "dia": "2026-12-06",
+  "extra": "5★",
+  "item": "TRS Coral Hotel",
+  "para": 25614,
+  "queda": 0.241,
+  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
+ },
+ {
+  "de": 7270,
+  "dia": "2026-12-06",
+  "extra": "5★",
+  "item": "Villa del Palmar Cancun Family Beach Resort & Spa",
+  "para": 6692,
+  "queda": 0.08,
+  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
  }
 ]
