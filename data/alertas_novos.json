@@ -1,29 +1,38 @@
 [
  {
-  "de": 25759,
-  "dia": "2026-12-06",
+  "de": 12164,
+  "dia": "2026-12-07",
   "extra": "5★",
-  "item": "Grand Palladium Select Costa Mujeres",
-  "para": 18586,
-  "queda": 0.278,
+  "item": "Sandos Cancun",
+  "para": 11442,
+  "queda": 0.059,
+  "viagem": "Cancún km 9–13, all inclusive (abril/2027)"
+ },
+ {
+  "de": 21894,
+  "dia": "2026-12-07",
+  "extra": "5★",
+  "item": "Majestic Mirage Costa Mujeres",
+  "para": 17494,
+  "queda": 0.201,
   "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
  },
  {
-  "de": 33731,
-  "dia": "2026-12-06",
+  "de": 20376,
+  "dia": "2026-12-07",
+  "extra": "5★",
+  "item": "Riu Latino Costa Mujeres",
+  "para": 12714,
+  "queda": 0.376,
+  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
+ },
+ {
+  "de": 25614,
+  "dia": "2026-12-07",
   "extra": "5★",
   "item": "TRS Coral Hotel",
-  "para": 25614,
-  "queda": 0.241,
-  "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
- },
- {
-  "de": 7270,
-  "dia": "2026-12-06",
-  "extra": "5★",
-  "item": "Villa del Palmar Cancun Family Beach Resort & Spa",
-  "para": 6692,
-  "queda": 0.08,
+  "para": 23816,
+  "queda": 0.07,
   "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
  }
 ]
