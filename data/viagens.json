@@ -271,10 +271,10 @@
    "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
   }
  ],
- "atualizado": "2026-12-12 22:14",
+ "atualizado": "2026-12-13 22:02",
  "itens": {
   "cancun-hotel": {
-   "atualizado": "2026-12-11",
+   "atualizado": "2026-12-13",
    "fonte": "Booking (levantamento de 25/11)",
    "hoteis": {
     "Beach Palace Cancun": {
@@ -312,10 +312,10 @@
      "visto": "2026-12-11"
     },
     "Fiesta Americana Villas Cancún": {
-     "avaliacoes": 5511,
+     "avaliacoes": 5513,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyi2CJeUKeUeORPkQDAbrhM2HqhHqY35IVMSQAvTrJYBg8SBToxFYuCiDfHyyKKsAjdshpFiUBSozo3b7gDVz1b959mGuaPicHMoYrryvJtdmTaNBK06hX2nyngmqDS1RcOBGOjA=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqw9AtsCK72pHlBf7C_aLg1ol9vYPhwSXZcRusM12SmO2QszwEMO2uBQF7vsJk3RufSazzxpAvbmEnVT3WfvuMFKBS440s5JJp__7WRUV_UqlP7DF_XivSq28QmHqddvc7rmeiQA=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.139466,
       "longitude": -86.75128
@@ -331,13 +331,14 @@
       "2026-12-07": 3987,
       "2026-12-08": 4475,
       "2026-12-10": 4126,
-      "2026-12-11": 4228
+      "2026-12-11": 4228,
+      "2026-12-13": 4104
      },
      "link": "https://www.fiestamericana.com/hoteles-y-resorts/fiesta-americana-cancun-villas",
      "nota_google": 4.5,
-     "oferta": "Great Deal",
+     "oferta": "",
      "token": "ChcIiqSJq-DOraUlGgsvZy8xdGhtbTE1eBAB",
-     "visto": "2026-12-11"
+     "visto": "2026-12-13"
     },
     "Fiesta Condesa Americana Cancún": {
      "avaliacoes": 8216,
@@ -408,10 +409,10 @@
      "visto": "2026-12-11"
     },
     "Hard Rock Hotel Cancun": {
-     "avaliacoes": 30295,
+     "avaliacoes": 30292,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpp02EMkXq3uvc02DSV8cWheTha3p1jXH7yq_q3VP9nzyr1jgrYQa69LQ9nt3pbCMI_bE9-wyT40OfIccaClQif_P4DG9Ajsld4JwyWYu1IDm0j0aoQJwLTe1ZAQUe8sJZ2wju3Q=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcr0gn01cuUWEt6aMe90hxWJpaX0VCv0lMHlLJDGRZA20UyhWb2mAGr7S6oyLcU1Z34KBH1wrGHItuoUgh_OSJY1A6dTdnuNrO-D6DTXeZ0Lpm6FhzOIB_5xbpw4nw9N-Ur2yRiw=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.0896127,
       "longitude": -86.7708629
@@ -422,13 +423,14 @@
       "2026-11-30": 16354,
       "2026-12-04": 17841,
       "2026-12-07": 16827,
-      "2026-12-10": 17078
+      "2026-12-10": 17078,
+      "2026-12-13": 17299
      },
      "link": "https://hotel.hardrock.com/cancun?utm_source=mybusiness&utm_medium=organic",
      "nota_google": 4.7,
      "oferta": "",
      "token": "ChkIoKPpxZmVoc7IARoML2cvMXE1Ym5qX3huEAE",
-     "visto": "2026-12-10"
+     "visto": "2026-12-13"
     },
     "Hilton Cancun Mar Caribe": {
      "avaliacoes": 4305,
@@ -452,10 +454,10 @@
      "visto": "2026-12-08"
     },
     "Hotel Emporio Cancún optional All-Inclusive": {
-     "avaliacoes": 9041,
+     "avaliacoes": 9042,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyFzATETpJ90kxVbt4rBUUv-zf8XzwsN6rBXlY7oxOx7yVEBh3_KX6KWbLwW6LC5_a6pl3U0LHEIvauT4__DBG_TM8xiPVkvZ0BnodzGo2gKsMScCjOFma-kDJWn2ayezSJefd=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqFMvCNuocmxjHF3-Gj6lZ44wy2prq7YRBh0v1Vv25hQ6SAbQuc5aXTsEyNf-HbHTtsKLMHEOCFO58YiIYH9FWyjR3ijCrxoXutLY31d-55Dk0dxdTw9gb9GoXct46-4-T7hR3=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.0731978,
       "longitude": -86.77652979999999
@@ -471,19 +473,20 @@
       "2026-12-07": 4608,
       "2026-12-08": 4768,
       "2026-12-10": 4439,
-      "2026-12-11": 3958
+      "2026-12-11": 3958,
+      "2026-12-13": 4467
      },
      "link": "https://hotelesemporio.com/hoteles/emporio-cancun/?partner=10956&utm_source=google&utm_medium=organic&utm_campaign=MyBusiness",
      "nota_google": 4.3,
-     "oferta": "Great Deal",
+     "oferta": "",
      "token": "ChgIs8bVrunR-N01GgwvZy8xcTYyOWtjdGIQAQ",
-     "visto": "2026-12-11"
+     "visto": "2026-12-13"
     },
     "Hotel NYX Cancun": {
-     "avaliacoes": 8884,
+     "avaliacoes": 8886,
      "destaque": true,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8vO2GnZbMI_V1VudRHG3kT5DixsCyUoJktUWjig9fPI5VCNvy3_XHK2sz6gvnBLgUzoA19biDa9NVdFufz_hiyBhzY51hmZz-fV5wQieBsCnGB_zxIF6jKC0sHP68iN9VEnEn=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1DnieqN61FIQFU-6dDP0A1XyI2GHOtBy503lii7ucse5BZcmepKRNIw3NyRAPCkzmXINkEGuvnRbdhFhDgm4ZFPAQXZHPJnFg6qrBsvruCGWHv1feJGPiZ8yQCSHtVZLex8HO=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.114281,
       "longitude": -86.7586275
@@ -497,7 +500,8 @@
       "2026-12-05": 7569,
       "2026-12-07": 7964,
       "2026-12-08": 6534,
-      "2026-12-11": 6760
+      "2026-12-11": 6760,
+      "2026-12-13": 7856
      },
      "link": "https://www.nyxhotels.com/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness&utm_content=nyxhotelcan&partner=7870",
      "nota_booking": 8.2,
@@ -505,16 +509,16 @@
      "oferta": "",
      "regiao": "km 11,5",
      "token": "ChoIjf-U-OOG4_-nARoNL2cvMTFiNXFoa2g2NRAB",
-     "visto": "2026-12-11"
+     "visto": "2026-12-13"
     },
     "Hotel Riu Cancun": {
-     "avaliacoes": 9957,
+     "avaliacoes": 845,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLcny97AIMSOtoBli78NjGXJz9y_--M1EfOvczdD-G5Y_2lb51Zf3-CuZf3zy91DEUIWwxa73aVQyiIdJsqTaSIQZXc11sU77tOSDtQoSeDEIykP-IUHPSjNVJur-CLalEFtEC02mQ=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbbCtbUJk6uTtBAK4BTATHJr_9Sc7whPuL-WXxjhD4kbDDhGxg-c7DhZ51kiisAzWNpUGso6WYSf8mb6-9zd2Odom_dAzXCAG3z8E2Lz-ufMXzcZNUv0VP93dQUPHWoIUuprSvJ1v4k0dx=s287-w287-h192-n-k-no-v1",
      "gps": {
-      "latitude": 21.142827999999998,
-      "longitude": -86.77506699999999
+      "latitude": 21.0584225,
+      "longitude": -86.7812887
      },
      "hist": {
       "2026-11-25": 12968,
@@ -527,13 +531,14 @@
       "2026-12-07": 12543,
       "2026-12-08": 12903,
       "2026-12-10": 11862,
-      "2026-12-11": 12689
+      "2026-12-11": 12689,
+      "2026-12-13": 12289
      },
-     "link": "https://www.riu.com/en/hotel/mexico/cancun/hotel-riu-caribe?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=CRB",
-     "nota_google": 4.4,
+     "link": "https://www.riu.com/en/hotel/mexico/cancun/hotel-riu-ventura?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=VEN",
+     "nota_google": 4.3,
      "oferta": "",
-     "token": "ChoIltaqkf3SoOTLARoNL2cvMTFiYnJucjdkeBAB",
-     "visto": "2026-12-11"
+     "token": "ChkIpMTmidOBrdl5Gg0vZy8xMXdfZGdxZHNwEAE",
+     "visto": "2026-12-13"
     },
     "Hyatt Vivid Cancun": {
      "avaliacoes": 3414,
@@ -765,10 +770,10 @@
      "visto": "2026-11-25"
     },
     "Royal Solaris Cancun": {
-     "avaliacoes": 5594,
+     "avaliacoes": 5603,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0cykk7ROxztiBmX0CztRoPHL8TRskEMxpAO3vfA31pzfD_YICNwYZU3nqc40e8bwKHsgfD6jwzNk_eMx0zi6dciNeigPlEJpq3vcmyoEpfLeBVVJpNITdHZN5l7LFLiZLZ0yW0SjuAyOYhSOZjL9tS0D1a3EijLpenwBKDk4FJSH85yQODGh-pFw=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0A_W1m1l43nDmXIbCXfplNyc4_MHRnCziWvsVXeoWGDpNKjw08msqi8Y3BB4nQFeTcXC5KI0qDYpYUnKAWR17FULHNCUgbKVWW09BTFWHm3pT2hvYDXBcT-DzmZHaLoCM5wv_DSoV3SEP32xZkfO4Fi6YhFGPBlrlEdaGT2ZrL74NGbseZXIuK0w=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.049615799999998,
       "longitude": -86.78256300000001
@@ -780,13 +785,14 @@
       "2026-12-04": 7748,
       "2026-12-05": 7827,
       "2026-12-07": 7818,
-      "2026-12-08": 7781
+      "2026-12-08": 7781,
+      "2026-12-13": 7792
      },
      "link": "https://www.hotelessolaris.com/cancun/royal-solaris-cancun",
      "nota_google": 4.3,
      "oferta": "",
      "token": "ChoI_InvlemoxZ6xARoNL2cvMTFidHdzNTMwdhAB",
-     "visto": "2026-12-08"
+     "visto": "2026-12-13"
     },
     "Royalton CHIC Cancun": {
      "destaque": true,
@@ -1034,7 +1040,7 @@
    ]
   },
   "mujeres-hotel": {
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-13",
    "fonte": "Booking (levantamento de 25/11)",
    "hoteis": {
     "Almare Isla Mujeres": {
@@ -1069,7 +1075,7 @@
      "visto": "2026-12-07"
     },
     "Beloved Playa Mujeres": {
-     "avaliacoes": 8523,
+     "avaliacoes": 8522,
      "destaque": false,
      "estrelas": 5,
      "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdL_z0l4AQIC6ao4HpACJQnWsVAWWqBzQvIZ-MmHwSXnH1Ubc380LposGD_Pz8wWE50pYmVZQ9QWWQ1DFkPJPtyr6A5RdtFX7gALD7Uy4iAB3OuIijM9n-Ck7uWjdqEiE7AU3s=s287-w287-h192-n-k-no-v1",
@@ -1088,13 +1094,14 @@
       "2026-12-07": 33524,
       "2026-12-09": 30076,
       "2026-12-10": 30344,
-      "2026-12-12": 30186
+      "2026-12-12": 30186,
+      "2026-12-13": 30233
      },
      "link": "https://a2.adform.net/C/?bn=46366221;cpdir=https://www.belovedhotels.com/cancun/beloved-playa-mujeres/?partner=5830&utm_medium=gmb&utm_source=google&utm_campaign=gmb-bpm",
      "nota_google": 4.9,
      "oferta": "",
      "token": "ChgIxJL4gLfgqbfhARoLL2cvMXdrNGYzNDEQAQ",
-     "visto": "2026-12-12"
+     "visto": "2026-12-13"
     },
     "Catalonia Grand Costa Mujeres": {
      "destaque": true,
@@ -1159,10 +1166,10 @@
      "visto": "2026-12-07"
     },
     "Excellence Playa Mujeres": {
-     "avaliacoes": 18690,
+     "avaliacoes": 18704,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYaSw2TNXIhKvJN_Pb6KfYkcMoQRL26CpTGAXu0hrdxj1jWnXuxemYjohbIguNc73nUoZTQWvG8YZQNROWeAwygvKO0AoqSba2huABS_kjAj8GlkfiEJrJC2nfQ4Vd9MhoOUtN5p4RJQRP=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWlBG2ygDhlxtGlsiaWq_hS2Iut7Pqe7JaClH5tb-HdwogiUMjhcmV51s3iL1txYxZ3JOs5N9QxyWDpg2D1yAXvOBYwVM4RgmfarpZAVBqZPSZ4N3wdHezb-UWW3TrGtEqVK-R81AvbSDA=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.2436202,
       "longitude": -86.8054827
@@ -1178,13 +1185,14 @@
       "2026-12-07": 27533,
       "2026-12-09": 24786,
       "2026-12-10": 28411,
-      "2026-12-12": 28296
+      "2026-12-12": 28296,
+      "2026-12-13": 28623
      },
      "link": "https://www.excellenceresorts.com/cancun/excellence-playa-mujeres/",
      "nota_google": 4.9,
      "oferta": "",
      "token": "ChcIkaCysLudxY9yGgsvZy8xdGQ3cGNrbRAB",
-     "visto": "2026-12-12"
+     "visto": "2026-12-13"
     },
     "Finest Playa Mujeres": {
      "avaliacoes": 25705,
@@ -1318,10 +1326,10 @@
      "visto": "2026-12-07"
     },
     "Mia Reef Isla Mujeres": {
-     "avaliacoes": 8625,
+     "avaliacoes": 8628,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgZ1E7BbmDCWXpfU6TZ8TzjgrKt_hpDVwmpAjm8OJpwhbQzAcLUlO-3y4M6nK6BxOCSQp2v8k-1d_gvuXSPyHmRoeb0HEu1kzgEy9fMMqwAy_GUIBaHoHkTjCyxhP7UlvZjKQ=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WibJNqphdZ-1iIqN-o1uX939Pz1MG0WtVes8eUKK-Pxuk0nsFZtTnKUhylpR7TLBlpXOJHP10o689AVzOSpK20hkUG7nOj-Bb_DuDIjhoHzTzofjm6TCafFR954Iuet3EbCOYQ=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.2631563,
       "longitude": -86.7487326
@@ -1337,13 +1345,14 @@
       "2026-12-07": 11003,
       "2026-12-09": 11045,
       "2026-12-10": 11385,
-      "2026-12-12": 11459
+      "2026-12-12": 11459,
+      "2026-12-13": 12814
      },
      "link": "https://www.hotelmiareefislamujeres.com/?partner=8570&utm_source=google&utm_medium=organic&utm_campaign=MyBusiness",
      "nota_google": 4.6,
-     "oferta": "Deal",
+     "oferta": "",
      "token": "ChkImPew6LTh-K5GGg0vZy8xMWJ0bXF3Y2I3EAE",
-     "visto": "2026-12-12"
+     "visto": "2026-12-13"
     },
     "Ocean Allure Costa Mujeres": {
      "destaque": true,
@@ -1358,10 +1367,10 @@
      "visto": "2026-11-25"
     },
     "Privilege Aluxes Isla Mujeres": {
-     "avaliacoes": 5462,
+     "avaliacoes": 5465,
      "destaque": true,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLfaeWt9wMnZRK8PHpEQ2h0PtRQAC03GDxbAPP-4hISljVunKDzhqv-rnIsnZaT9NgJNScJLsqBV9vtDmHPnJVo0loux7QOaafwZmKfoPFc6FcL3KGZ5jfslPwG4EZrvviuvjnfo=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgkmw1gN9V-eZk25PT6BxmKcsD6ZqeOb9QScijDYttPLRcjb-SBi_wGuEwKsBQ8G9OrY_9r0S7T6djJ7CR25mKiFoJHGna7aWgXdfleYY8T4fnIyllZaKp5UwuKX6WDz6n1U19v=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.2575678,
       "longitude": -86.750867
@@ -1378,7 +1387,8 @@
       "2026-12-07": 11662,
       "2026-12-09": 11635,
       "2026-12-10": 11839,
-      "2026-12-12": 11773
+      "2026-12-12": 11773,
+      "2026-12-13": 11773
      },
      "link": "https://www.privilegehotels.com/?utm_source=google&utm_medium=mybusiness&utm_campaign=boton",
      "nota_booking": 8.5,
@@ -1386,7 +1396,7 @@
      "oferta": "",
      "regiao": "Isla Mujeres · só adultos",
      "token": "ChgIyPjoup2Q8PM3GgwvZy8xMmhtY2dxOTgQAQ",
-     "visto": "2026-12-12"
+     "visto": "2026-12-13"
     },
     "Riu Latino Costa Mujeres": {
      "avaliacoes": 4338,
@@ -1463,10 +1473,10 @@
      "visto": "2026-12-07"
     },
     "Villa del Palmar Cancun Family Beach Resort & Spa": {
-     "avaliacoes": 6585,
+     "avaliacoes": 6586,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDF35eTmpiKshRYpTXFKX1oxqKe9_jCqx4VnDmUczWlsk5d3RBQy5LToMUTf-ST7SuZY-vk-SCokGTPJnnBM4qVwXpWEJlCMPUcu3zc2lHhPT4MRgbFbxRmTptefo2lNSgNP-e=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyRhf6eqMhFu7vWdhojPDEpE0h_ilcv-QZN8I3x0oT9qrbDj9WSa8O0QDKdWTscRLPxcYkhp0AuOxi7yf_DP3rXZiBSAxaI0dA7vQcTjuq1yehSD_gHM2j5vE_55jThRbu5dJB=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.231886600000003,
       "longitude": -86.8038502
@@ -1482,13 +1492,14 @@
       "2026-12-07": 7177,
       "2026-12-09": 6651,
       "2026-12-10": 6768,
-      "2026-12-12": 7661
+      "2026-12-12": 7661,
+      "2026-12-13": 7661
      },
      "link": "https://www.villapalmarcancun.com/?partner=8934&utm_source=googlemb&utm_medium=organic&utm_campaign=web_link",
      "nota_google": 4.3,
      "oferta": "",
      "token": "ChcIpqWWj_aPj5VtGgsvZy8xdGZqeGJreRAB",
-     "visto": "2026-12-12"
+     "visto": "2026-12-13"
     }
    }
   }
