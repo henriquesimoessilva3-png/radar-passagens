@@ -57,23 +57,23 @@
   "volta": "2027-02-07"
  },
  "BH|AJU|2027-02": {
-  "cia": "Gol",
+  "cia": "Azul e Gol",
   "codigo": "AJU",
-  "desconto": 0.109,
+  "desconto": -0.107,
   "destino": "Aracaju",
   "dias_hist": 57,
-  "duracao": 385,
-  "ida": "2027-02-21",
+  "duracao": 120,
+  "ida": "2027-02-27",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1294,
+  "paradas": 2,
+  "preco": 1607,
   "ref": 1452,
-  "visto": "2026-12-12",
-  "volta": "2027-02-27"
+  "visto": "2026-12-16",
+  "volta": "2027-03-05"
  },
  "BH|AJU|2027-03": {
   "cia": "Gol",
@@ -112,6 +112,25 @@
   "ref": 1452,
   "visto": "2026-12-15",
   "volta": "2027-04-18"
+ },
+ "BH|AJU|2027-05": {
+  "cia": "Azul",
+  "codigo": "AJU",
+  "desconto": -0.14,
+  "destino": "Aracaju",
+  "dias_hist": 57,
+  "duracao": 120,
+  "ida": "2027-05-08",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 1656,
+  "ref": 1452,
+  "visto": "2026-12-16",
+  "volta": "2027-05-15"
  },
  "BH|AMS|2026-12": {
   "cia": "LATAM",
@@ -196,10 +215,91 @@
   "destino": "Anchorage",
   "dias_hist": 64,
   "duracao": 1655,
+  "google": {
+   "data": "2026-12-16",
+   "hist": [
+    [
+     1795921200,
+     6889
+    ],
+    [
+     1796007600,
+     6889
+    ],
+    [
+     1796094000,
+     6889
+    ],
+    [
+     1796180400,
+     6898
+    ],
+    [
+     1796266800,
+     6949
+    ],
+    [
+     1796353200,
+     6949
+    ],
+    [
+     1796439600,
+     6967
+    ],
+    [
+     1796526000,
+     7074
+    ],
+    [
+     1796612400,
+     7074
+    ],
+    [
+     1796698800,
+     7046
+    ],
+    [
+     1796785200,
+     7046
+    ],
+    [
+     1796871600,
+     7172
+    ],
+    [
+     1796958000,
+     7752
+    ],
+    [
+     1797044400,
+     7819
+    ],
+    [
+     1797130800,
+     7827
+    ],
+    [
+     1797217200,
+     7827
+    ],
+    [
+     1797303600,
+     7827
+    ],
+    [
+     1797390000,
+     7889
+    ]
+   ],
+   "max": 14000,
+   "min": 8000,
+   "nivel": "low",
+   "preco": 7889
+  },
   "ida": "2027-01-28",
-  "motivo": "Dentro do normal para a rota",
+  "motivo": "Google Flights classifica como preço baixo",
   "nacional": false,
-  "nivel": "normal",
+  "nivel": "bom",
   "origem": "BH",
   "pais": "Estados Unidos",
   "paradas": 2,
@@ -399,23 +499,23 @@
   "volta": "2027-02-26"
  },
  "BH|BEL|2027-03": {
-  "cia": "Gol e LATAM",
+  "cia": "LATAM",
   "codigo": "BEL",
-  "desconto": -0.046,
+  "desconto": -0.012,
   "destino": "Belém",
   "dias_hist": 66,
-  "duracao": 355,
-  "ida": "2027-03-14",
+  "duracao": 280,
+  "ida": "2027-03-21",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1036,
+  "preco": 1002,
   "ref": 990,
-  "visto": "2026-12-15",
-  "volta": "2027-03-20"
+  "visto": "2026-12-16",
+  "volta": "2027-03-27"
  },
  "BH|BEL|2027-04": {
   "cia": "Gol e LATAM",
@@ -437,23 +537,23 @@
   "volta": "2027-04-26"
  },
  "BH|BEL|2027-05": {
-  "cia": "Gol",
+  "cia": "LATAM",
   "codigo": "BEL",
-  "desconto": 0.089,
+  "desconto": -0.012,
   "destino": "Belém",
   "dias_hist": 66,
-  "duracao": 360,
-  "ida": "2027-05-24",
+  "duracao": 350,
+  "ida": "2027-05-02",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 902,
+  "preco": 1002,
   "ref": 990,
-  "visto": "2026-12-09",
-  "volta": "2027-06-02"
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|BER|2027-01": {
   "cia": "Tap Air Portugal",
@@ -743,7 +843,7 @@
  "BH|BPS|2027-03": {
   "cia": "Gol e LATAM",
   "codigo": "BPS",
-  "desconto": -0.04,
+  "desconto": -0.14,
   "destino": "Porto Seguro",
   "dias_hist": 57,
   "duracao": 75,
@@ -754,9 +854,9 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1085,
+  "preco": 1189,
   "ref": 1043,
-  "visto": "2026-12-15",
+  "visto": "2026-12-16",
   "volta": "2027-04-04"
  },
  "BH|BPS|2027-04": {
@@ -779,23 +879,23 @@
   "volta": "2027-04-17"
  },
  "BH|BPS|2027-05": {
-  "cia": "Gol e LATAM",
+  "cia": "Gol",
   "codigo": "BPS",
-  "desconto": 0.003,
+  "desconto": -0.139,
   "destino": "Porto Seguro",
   "dias_hist": 57,
-  "duracao": 85,
-  "ida": "2027-05-08",
+  "duracao": 75,
+  "ida": "2027-05-02",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1040,
+  "paradas": 0,
+  "preco": 1188,
   "ref": 1043,
-  "visto": "2026-12-11",
-  "volta": "2027-05-16"
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|BSB|2027-01": {
   "cia": "Gol",
@@ -838,7 +938,7 @@
  "BH|BSB|2027-03": {
   "cia": "Gol",
   "codigo": "BSB",
-  "desconto": -0.082,
+  "desconto": -0.077,
   "destino": "Brasília",
   "dias_hist": 66,
   "duracao": 85,
@@ -848,11 +948,11 @@
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 0,
-  "preco": 464,
+  "paradas": 1,
+  "preco": 462,
   "ref": 429,
-  "visto": "2026-12-15",
-  "volta": "2027-03-27"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|BSB|2027-04": {
   "cia": "Gol",
@@ -872,6 +972,25 @@
   "ref": 429,
   "visto": "2026-12-15",
   "volta": "2027-04-10"
+ },
+ "BH|BSB|2027-05": {
+  "cia": "LATAM",
+  "codigo": "BSB",
+  "desconto": -0.166,
+  "destino": "Brasília",
+  "dias_hist": 66,
+  "duracao": 85,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 500,
+  "ref": 429,
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
  },
  "BH|BUD|2026-12": {
   "cia": "LATAM e Lufthansa",
@@ -1009,7 +1128,7 @@
  "BH|BVB|2027-05": {
   "cia": "LATAM",
   "codigo": "BVB",
-  "desconto": 0.058,
+  "desconto": -0.088,
   "destino": "Boa Vista",
   "dias_hist": 57,
   "duracao": 405,
@@ -1020,9 +1139,9 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1278,
+  "preco": 1477,
   "ref": 1357,
-  "visto": "2026-12-08",
+  "visto": "2026-12-16",
   "volta": "2027-05-17"
  },
  "BH|BYO|2027-01": {
@@ -1079,7 +1198,7 @@
   "paradas": 1,
   "preco": 1068,
   "ref": 975,
-  "visto": "2026-12-15",
+  "visto": "2026-12-16",
   "volta": "2027-04-01"
  },
  "BH|BYO|2027-04": {
@@ -1100,6 +1219,25 @@
   "ref": 975,
   "visto": "2026-12-15",
   "volta": "2027-04-12"
+ },
+ "BH|BYO|2027-05": {
+  "cia": "LATAM",
+  "codigo": "BYO",
+  "desconto": -0.51,
+  "destino": "Bonito",
+  "dias_hist": 57,
+  "duracao": 355,
+  "ida": "2027-05-17",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1472,
+  "ref": 975,
+  "visto": "2026-12-16",
+  "volta": "2027-05-24"
  },
  "BH|CDG|2027-01": {
   "cia": "LATAM",
@@ -1161,7 +1299,7 @@
  "BH|CFB|2027-01": {
   "cia": "Azul",
   "codigo": "CFB",
-  "desconto": -0.402,
+  "desconto": -0.057,
   "destino": "Cabo Frio",
   "dias_hist": 51,
   "duracao": 80,
@@ -1172,9 +1310,9 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 0,
-  "preco": 934,
+  "preco": 704,
   "ref": 666,
-  "visto": "2026-12-15",
+  "visto": "2026-12-16",
   "volta": "2027-02-06"
  },
  "BH|CFB|2027-02": {
@@ -1233,6 +1371,25 @@
   "ref": 666,
   "visto": "2026-12-15",
   "volta": "2027-04-25"
+ },
+ "BH|CFB|2027-05": {
+  "cia": "LATAM",
+  "codigo": "CFB",
+  "desconto": -0.024,
+  "destino": "Cabo Frio",
+  "dias_hist": 51,
+  "duracao": 480,
+  "ida": "2027-05-31",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 682,
+  "ref": 666,
+  "visto": "2026-12-16",
+  "volta": "2027-06-07"
  },
  "BH|CGB|2027-01": {
   "cia": "LATAM",
@@ -1309,6 +1466,25 @@
   "ref": 1040,
   "visto": "2026-12-15",
   "volta": "2027-04-09"
+ },
+ "BH|CGB|2027-05": {
+  "cia": "LATAM",
+  "codigo": "CGB",
+  "desconto": -0.11,
+  "destino": "Cuiabá",
+  "dias_hist": 57,
+  "duracao": 275,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1154,
+  "ref": 1040,
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
  },
  "BH|CGH|2027-02": {
   "cia": "Azul",
@@ -1444,23 +1620,42 @@
   "volta": "2027-03-20"
  },
  "BH|CGR|2027-04": {
-  "cia": "Gol",
+  "cia": "LATAM",
   "codigo": "CGR",
-  "desconto": 0.033,
+  "desconto": -0.09,
   "destino": "Campo Grande",
   "dias_hist": 57,
-  "duracao": 300,
-  "ida": "2027-04-01",
+  "duracao": 255,
+  "ida": "2027-04-23",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1006,
+  "preco": 1134,
   "ref": 1040,
-  "visto": "2026-12-15",
-  "volta": "2027-04-07"
+  "visto": "2026-12-16",
+  "volta": "2027-05-02"
+ },
+ "BH|CGR|2027-05": {
+  "cia": "LATAM",
+  "codigo": "CGR",
+  "desconto": -0.09,
+  "destino": "Campo Grande",
+  "dias_hist": 57,
+  "duracao": 255,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1134,
+  "ref": 1040,
+  "visto": "2026-12-16",
+  "volta": "2027-05-09"
  },
  "BH|CPH|2026-12": {
   "cia": "Gol, KLM e LATAM",
@@ -1634,23 +1829,23 @@
   "volta": "2027-02-18"
  },
  "BH|CWB|2027-03": {
-  "cia": "Gol",
+  "cia": "LATAM",
   "codigo": "CWB",
-  "desconto": 0.077,
+  "desconto": -0.015,
   "destino": "Curitiba",
   "dias_hist": 66,
   "duracao": 200,
-  "ida": "2027-03-01",
+  "ida": "2027-03-18",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 624,
+  "preco": 686,
   "ref": 676,
-  "visto": "2026-12-12",
-  "volta": "2027-03-08"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|CWB|2027-04": {
   "cia": "Gol",
@@ -1670,6 +1865,25 @@
   "ref": 676,
   "visto": "2026-12-15",
   "volta": "2027-04-10"
+ },
+ "BH|CWB|2027-05": {
+  "cia": "LATAM",
+  "codigo": "CWB",
+  "desconto": -0.015,
+  "destino": "Curitiba",
+  "dias_hist": 66,
+  "duracao": 190,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 686,
+  "ref": 676,
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
  },
  "BH|CXJ|2027-01": {
   "cia": "Gol e LATAM",
@@ -1712,21 +1926,21 @@
  "BH|CXJ|2027-03": {
   "cia": "Gol",
   "codigo": "CXJ",
-  "desconto": -0.279,
+  "desconto": -0.089,
   "destino": "Caxias do Sul",
   "dias_hist": 57,
-  "duracao": 510,
-  "ida": "2027-03-14",
+  "duracao": 230,
+  "ida": "2027-03-18",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1184,
+  "preco": 1008,
   "ref": 926,
-  "visto": "2026-12-15",
-  "volta": "2027-03-20"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|CXJ|2027-04": {
   "cia": "Gol",
@@ -1746,6 +1960,25 @@
   "ref": 926,
   "visto": "2026-12-15",
   "volta": "2027-04-07"
+ },
+ "BH|CXJ|2027-05": {
+  "cia": "LATAM",
+  "codigo": "CXJ",
+  "desconto": -0.089,
+  "destino": "Caxias do Sul",
+  "dias_hist": 57,
+  "duracao": 400,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1008,
+  "ref": 926,
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
  },
  "BH|DUB|2027-01": {
   "cia": "Gol e KLM",
@@ -2092,20 +2325,20 @@
  "BH|FEN|2027-03": {
   "cia": "Azul",
   "codigo": "FEN",
-  "desconto": 0.121,
+  "desconto": 0.342,
   "destino": "Fernando de Noronha",
   "dias_hist": 66,
   "duracao": 525,
   "ida": "2027-03-27",
-  "motivo": "Dentro do normal para a rota",
+  "motivo": "Muito abaixo da mediana do histórico",
   "nacional": true,
-  "nivel": "normal",
+  "nivel": "otimo",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 2230,
+  "preco": 1669,
   "ref": 2536,
-  "visto": "2026-12-15",
+  "visto": "2026-12-16",
   "volta": "2027-04-03"
  },
  "BH|FEN|2027-04": {
@@ -2128,9 +2361,9 @@
   "volta": "2027-05-05"
  },
  "BH|FEN|2027-05": {
-  "cia": "LATAM",
+  "cia": "Azul e LATAM",
   "codigo": "FEN",
-  "desconto": 0.289,
+  "desconto": 0.278,
   "destino": "Fernando de Noronha",
   "dias_hist": 66,
   "duracao": 355,
@@ -2141,9 +2374,9 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1802,
+  "preco": 1832,
   "ref": 2536,
-  "visto": "2026-12-12",
+  "visto": "2026-12-16",
   "volta": "2027-06-02"
  },
  "BH|FLN|2027-01": {
@@ -2185,23 +2418,23 @@
   "volta": "2027-02-26"
  },
  "BH|FLN|2027-03": {
-  "cia": "Gol",
+  "cia": "LATAM",
   "codigo": "FLN",
-  "desconto": -0.009,
+  "desconto": -0.042,
   "destino": "Florianópolis",
   "dias_hist": 66,
   "duracao": 215,
-  "ida": "2027-03-01",
+  "ida": "2027-03-18",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 672,
+  "preco": 694,
   "ref": 666,
-  "visto": "2026-12-12",
-  "volta": "2027-03-07"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|FLN|2027-04": {
   "cia": "Gol",
@@ -2221,6 +2454,25 @@
   "ref": 666,
   "visto": "2026-12-15",
   "volta": "2027-04-13"
+ },
+ "BH|FLN|2027-05": {
+  "cia": "Gol",
+  "codigo": "FLN",
+  "desconto": -0.042,
+  "destino": "Florianópolis",
+  "dias_hist": 66,
+  "duracao": 270,
+  "ida": "2027-05-02",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 2,
+  "preco": 694,
+  "ref": 666,
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|FLR|2026-12": {
   "cia": "Air France, Gol e KLM",
@@ -2337,23 +2589,42 @@
   "volta": "2027-03-26"
  },
  "BH|FOR|2027-04": {
-  "cia": "Gol",
+  "cia": "LATAM",
   "codigo": "FOR",
-  "desconto": -0.094,
+  "desconto": -0.191,
   "destino": "Fortaleza",
   "dias_hist": 66,
-  "duracao": 270,
-  "ida": "2027-04-15",
+  "duracao": 165,
+  "ida": "2027-04-30",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 989,
+  "paradas": 0,
+  "preco": 1077,
   "ref": 904,
-  "visto": "2026-12-15",
-  "volta": "2027-04-22"
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
+ },
+ "BH|FOR|2027-05": {
+  "cia": "LATAM",
+  "codigo": "FOR",
+  "desconto": -0.191,
+  "destino": "Fortaleza",
+  "dias_hist": 66,
+  "duracao": 165,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 1077,
+  "ref": 904,
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
  },
  "BH|FTE|2027-01": {
   "cia": "Aerolineas Argentinas, Gol e LATAM",
@@ -2488,6 +2759,25 @@
   "visto": "2026-12-15",
   "volta": "2027-04-07"
  },
+ "BH|GIG|2027-05": {
+  "cia": "Gol",
+  "codigo": "GIG",
+  "desconto": -0.129,
+  "destino": "Rio de Janeiro",
+  "dias_hist": 68,
+  "duracao": 55,
+  "ida": "2027-05-02",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 715,
+  "ref": 634,
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
+ },
  "BH|GPS|2026-12": {
   "cia": "LATAM",
   "codigo": "GPS",
@@ -2529,21 +2819,21 @@
  "BH|GRU|2027-03": {
   "cia": "Gol",
   "codigo": "GRU",
-  "desconto": -0.178,
+  "desconto": 0.019,
   "destino": "São Paulo",
   "dias_hist": 52,
-  "duracao": 75,
-  "ida": "2027-03-14",
+  "duracao": 80,
+  "ida": "2027-03-18",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 0,
-  "preco": 496,
+  "preco": 413,
   "ref": 421,
-  "visto": "2026-12-15",
-  "volta": "2027-03-20"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|GRU|2027-04": {
   "cia": "Gol",
@@ -2563,6 +2853,25 @@
   "ref": 421,
   "visto": "2026-12-15",
   "volta": "2027-04-07"
+ },
+ "BH|GRU|2027-05": {
+  "cia": "Azul",
+  "codigo": "GRU",
+  "desconto": -0.076,
+  "destino": "São Paulo",
+  "dias_hist": 52,
+  "duracao": 85,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 453,
+  "ref": 421,
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
  },
  "BH|GYN|2027-01": {
   "cia": "Gol",
@@ -2622,23 +2931,42 @@
   "volta": "2027-03-17"
  },
  "BH|GYN|2027-04": {
-  "cia": "Gol",
+  "cia": "Azul",
   "codigo": "GYN",
-  "desconto": 0.123,
+  "desconto": 0.08,
   "destino": "Goiânia",
   "dias_hist": 57,
-  "duracao": 240,
-  "ida": "2027-04-15",
+  "duracao": 85,
+  "ida": "2027-04-11",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 866,
+  "paradas": 0,
+  "preco": 909,
   "ref": 988,
-  "visto": "2026-12-15",
-  "volta": "2027-04-23"
+  "visto": "2026-12-16",
+  "volta": "2027-04-20"
+ },
+ "BH|GYN|2027-05": {
+  "cia": "Azul",
+  "codigo": "GYN",
+  "desconto": 0.218,
+  "destino": "Goiânia",
+  "dias_hist": 57,
+  "duracao": 85,
+  "ida": "2027-05-01",
+  "motivo": "Abaixo da mediana do histórico",
+  "nacional": true,
+  "nivel": "bom",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 773,
+  "ref": 988,
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|HKG|2027-01": {
   "cia": "Azul, Ethiopian e LATAM",
@@ -2926,23 +3254,42 @@
   "volta": "2027-03-30"
  },
  "BH|IGU|2027-04": {
-  "cia": "Gol",
+  "cia": "Azul e Gol",
   "codigo": "IGU",
-  "desconto": 0.036,
+  "desconto": -0.139,
   "destino": "Foz do Iguaçu",
   "dias_hist": 66,
-  "duracao": 235,
-  "ida": "2027-04-03",
+  "duracao": 260,
+  "ida": "2027-04-26",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 2,
-  "preco": 1346,
+  "paradas": 1,
+  "preco": 1590,
   "ref": 1396,
-  "visto": "2026-12-15",
-  "volta": "2027-04-10"
+  "visto": "2026-12-16",
+  "volta": "2027-05-04"
+ },
+ "BH|IGU|2027-05": {
+  "cia": "Azul e Gol",
+  "codigo": "IGU",
+  "desconto": -0.139,
+  "destino": "Foz do Iguaçu",
+  "dias_hist": 66,
+  "duracao": 260,
+  "ida": "2027-05-03",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1590,
+  "ref": 1396,
+  "visto": "2026-12-16",
+  "volta": "2027-05-12"
  },
  "BH|IMP|2027-01": {
   "cia": "LATAM",
@@ -3004,21 +3351,40 @@
  "BH|IMP|2027-04": {
   "cia": "LATAM",
   "codigo": "IMP",
-  "desconto": 0.223,
+  "desconto": 0.145,
   "destino": "Imperatriz",
   "dias_hist": 57,
   "duracao": 295,
   "ida": "2027-04-22",
-  "motivo": "Abaixo da mediana do histórico",
+  "motivo": "Dentro do normal para a rota",
   "nacional": true,
-  "nivel": "bom",
+  "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 926,
+  "preco": 1019,
   "ref": 1192,
-  "visto": "2026-12-15",
+  "visto": "2026-12-16",
   "volta": "2027-05-01"
+ },
+ "BH|IMP|2027-05": {
+  "cia": "LATAM",
+  "codigo": "IMP",
+  "desconto": 0.145,
+  "destino": "Imperatriz",
+  "dias_hist": 57,
+  "duracao": 295,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1019,
+  "ref": 1192,
+  "visto": "2026-12-16",
+  "volta": "2027-05-09"
  },
  "BH|IOS|2027-01": {
   "cia": "Azul",
@@ -3078,23 +3444,42 @@
   "volta": "2027-04-02"
  },
  "BH|IOS|2027-04": {
-  "cia": "Azul e Gol",
+  "cia": "Gol",
   "codigo": "IOS",
-  "desconto": -0.201,
+  "desconto": 0.109,
   "destino": "Ilhéus",
   "dias_hist": 57,
-  "duracao": 275,
-  "ida": "2027-04-15",
+  "duracao": 360,
+  "ida": "2027-04-02",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1800,
+  "preco": 1335,
   "ref": 1499,
-  "visto": "2026-12-15",
-  "volta": "2027-04-24"
+  "visto": "2026-12-16",
+  "volta": "2027-04-09"
+ },
+ "BH|IOS|2027-05": {
+  "cia": "Azul",
+  "codigo": "IOS",
+  "desconto": -0.101,
+  "destino": "Ilhéus",
+  "dias_hist": 57,
+  "duracao": 90,
+  "ida": "2027-05-20",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 1650,
+  "ref": 1499,
+  "visto": "2026-12-16",
+  "volta": "2027-05-29"
  },
  "BH|IST|2027-02": {
   "cia": "LATAM e Lufthansa",
@@ -3308,21 +3693,21 @@
  "BH|JOI|2027-03": {
   "cia": "LATAM",
   "codigo": "JOI",
-  "desconto": 0.076,
+  "desconto": 0.191,
   "destino": "Joinville",
   "dias_hist": 57,
-  "duracao": 315,
-  "ida": "2027-03-14",
-  "motivo": "Dentro do normal para a rota",
+  "duracao": 230,
+  "ida": "2027-03-18",
+  "motivo": "Abaixo da mediana do histórico",
   "nacional": true,
-  "nivel": "normal",
+  "nivel": "bom",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 532,
+  "preco": 466,
   "ref": 576,
-  "visto": "2026-12-15",
-  "volta": "2027-03-20"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|JOI|2027-04": {
   "cia": "LATAM",
@@ -3342,6 +3727,25 @@
   "ref": 576,
   "visto": "2026-12-15",
   "volta": "2027-04-07"
+ },
+ "BH|JOI|2027-05": {
+  "cia": "Gol e LATAM",
+  "codigo": "JOI",
+  "desconto": 0.054,
+  "destino": "Joinville",
+  "dias_hist": 57,
+  "duracao": 245,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 545,
+  "ref": 576,
+  "visto": "2026-12-16",
+  "volta": "2027-05-09"
  },
  "BH|JPA|2027-01": {
   "cia": "LATAM",
@@ -3401,23 +3805,42 @@
   "volta": "2027-03-22"
  },
  "BH|JPA|2027-04": {
-  "cia": "Gol e LATAM",
+  "cia": "Gol",
   "codigo": "JPA",
-  "desconto": -0.265,
+  "desconto": -0.321,
+  "destino": "João Pessoa",
+  "dias_hist": 57,
+  "duracao": 535,
+  "ida": "2027-04-02",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 2,
+  "preco": 1528,
+  "ref": 1157,
+  "visto": "2026-12-16",
+  "volta": "2027-04-10"
+ },
+ "BH|JPA|2027-05": {
+  "cia": "Gol",
+  "codigo": "JPA",
+  "desconto": -0.321,
   "destino": "João Pessoa",
   "dias_hist": 57,
   "duracao": 260,
-  "ida": "2027-04-05",
+  "ida": "2027-05-01",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1464,
+  "preco": 1528,
   "ref": 1157,
-  "visto": "2026-12-15",
-  "volta": "2027-04-14"
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|JPR|2027-01": {
   "cia": "LATAM",
@@ -3441,21 +3864,21 @@
  "BH|JPR|2027-02": {
   "cia": "LATAM",
   "codigo": "JPR",
-  "desconto": -0.199,
+  "desconto": -0.244,
   "destino": "Ji-Paraná",
   "dias_hist": 53,
   "duracao": 320,
-  "ida": "2027-02-11",
+  "ida": "2027-02-13",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1906,
+  "preco": 1976,
   "ref": 1589,
-  "visto": "2026-12-15",
-  "volta": "2027-02-18"
+  "visto": "2026-12-16",
+  "volta": "2027-02-20"
  },
  "BH|JPR|2027-03": {
   "cia": "LATAM",
@@ -3764,21 +4187,40 @@
  "BH|LDB|2027-04": {
   "cia": "Gol",
   "codigo": "LDB",
-  "desconto": -0.031,
+  "desconto": -0.159,
   "destino": "Londrina",
   "dias_hist": 57,
-  "duracao": 250,
-  "ida": "2027-04-01",
+  "duracao": 310,
+  "ida": "2027-04-29",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 3,
+  "preco": 972,
+  "ref": 839,
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
+ },
+ "BH|LDB|2027-05": {
+  "cia": "Gol",
+  "codigo": "LDB",
+  "desconto": -0.159,
+  "destino": "Londrina",
+  "dias_hist": 57,
+  "duracao": 210,
+  "ida": "2027-05-22",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 865,
+  "preco": 972,
   "ref": 839,
-  "visto": "2026-12-15",
-  "volta": "2027-04-07"
+  "visto": "2026-12-16",
+  "volta": "2027-05-31"
  },
  "BH|LGW|2026-12": {
   "cia": "Air France e Gol",
@@ -4066,23 +4508,23 @@
   "volta": "2027-01-28"
  },
  "BH|MAO|2027-02": {
-  "cia": "Gol",
+  "cia": "Azul",
   "codigo": "MAO",
-  "desconto": -0.188,
+  "desconto": -0.118,
   "destino": "Manaus",
   "dias_hist": 66,
-  "duracao": 690,
-  "ida": "2027-02-12",
+  "duracao": 220,
+  "ida": "2027-02-19",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 2,
-  "preco": 1412,
+  "paradas": 0,
+  "preco": 1329,
   "ref": 1189,
-  "visto": "2026-12-15",
-  "volta": "2027-02-21"
+  "visto": "2026-12-16",
+  "volta": "2027-02-25"
  },
  "BH|MAO|2027-03": {
   "cia": "Gol",
@@ -4122,6 +4564,25 @@
   "visto": "2026-12-15",
   "volta": "2027-04-07"
  },
+ "BH|MAO|2027-05": {
+  "cia": "Azul",
+  "codigo": "MAO",
+  "desconto": 0.018,
+  "destino": "Manaus",
+  "dias_hist": 66,
+  "duracao": 220,
+  "ida": "2027-05-15",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 1168,
+  "ref": 1189,
+  "visto": "2026-12-16",
+  "volta": "2027-05-22"
+ },
  "BH|MCP|2027-01": {
   "cia": "Azul",
   "codigo": "MCP",
@@ -4144,7 +4605,7 @@
  "BH|MCP|2027-02": {
   "cia": "LATAM",
   "codigo": "MCP",
-  "desconto": -0.152,
+  "desconto": -0.271,
   "destino": "Macapá",
   "dias_hist": 57,
   "duracao": 390,
@@ -4155,9 +4616,9 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1248,
+  "preco": 1377,
   "ref": 1083,
-  "visto": "2026-12-15",
+  "visto": "2026-12-16",
   "volta": "2027-03-03"
  },
  "BH|MCP|2027-03": {
@@ -4197,6 +4658,25 @@
   "ref": 1083,
   "visto": "2026-12-15",
   "volta": "2027-04-12"
+ },
+ "BH|MCP|2027-05": {
+  "cia": "Gol",
+  "codigo": "MCP",
+  "desconto": -0.303,
+  "destino": "Macapá",
+  "dias_hist": 57,
+  "duracao": 420,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 2,
+  "preco": 1411,
+  "ref": 1083,
+  "visto": "2026-12-16",
+  "volta": "2027-05-07"
  },
  "BH|MCZ|2027-01": {
   "cia": "Azul",
@@ -4275,23 +4755,23 @@
   "volta": "2027-04-10"
  },
  "BH|MCZ|2027-05": {
-  "cia": "Gol",
+  "cia": "Azul",
   "codigo": "MCZ",
-  "desconto": -0.026,
+  "desconto": -0.096,
   "destino": "Maceió",
   "dias_hist": 66,
-  "duracao": 240,
-  "ida": "2027-05-31",
+  "duracao": 135,
+  "ida": "2027-05-29",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 2,
-  "preco": 1244,
+  "paradas": 0,
+  "preco": 1328,
   "ref": 1212,
-  "visto": "2026-12-10",
-  "volta": "2027-06-08"
+  "visto": "2026-12-16",
+  "volta": "2027-06-05"
  },
  "BH|MEL|2027-01": {
   "cia": "LATAM e Qatar Airways",
@@ -4389,23 +4869,23 @@
   "volta": "2027-02-20"
  },
  "BH|MGF|2027-03": {
-  "cia": "Gol",
+  "cia": "LATAM",
   "codigo": "MGF",
-  "desconto": 0.212,
+  "desconto": 0.052,
   "destino": "Maringá",
   "dias_hist": 57,
-  "duracao": 220,
-  "ida": "2027-03-06",
-  "motivo": "Abaixo da mediana do histórico",
+  "duracao": 215,
+  "ida": "2027-03-18",
+  "motivo": "Dentro do normal para a rota",
   "nacional": true,
-  "nivel": "bom",
+  "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 2,
-  "preco": 662,
+  "paradas": 1,
+  "preco": 796,
   "ref": 840,
-  "visto": "2026-12-12",
-  "volta": "2027-03-15"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|MGF|2027-04": {
   "cia": "Gol",
@@ -4425,6 +4905,25 @@
   "ref": 840,
   "visto": "2026-12-15",
   "volta": "2027-04-10"
+ },
+ "BH|MGF|2027-05": {
+  "cia": "LATAM",
+  "codigo": "MGF",
+  "desconto": 0.052,
+  "destino": "Maringá",
+  "dias_hist": 57,
+  "duracao": 300,
+  "ida": "2027-05-20",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 796,
+  "ref": 840,
+  "visto": "2026-12-16",
+  "volta": "2027-05-26"
  },
  "BH|MIA|2027-01": {
   "cia": "LATAM",
@@ -4663,23 +5162,42 @@
   "volta": "2027-03-31"
  },
  "BH|NAT|2027-04": {
+  "cia": "Gol",
+  "codigo": "NAT",
+  "desconto": -0.255,
+  "destino": "Natal",
+  "dias_hist": 66,
+  "duracao": 315,
+  "ida": "2027-04-18",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 2,
+  "preco": 1491,
+  "ref": 1188,
+  "visto": "2026-12-16",
+  "volta": "2027-04-24"
+ },
+ "BH|NAT|2027-05": {
   "cia": "Gol e LATAM",
   "codigo": "NAT",
-  "desconto": -0.13,
+  "desconto": 0.043,
   "destino": "Natal",
   "dias_hist": 66,
   "duracao": 260,
-  "ida": "2027-04-09",
+  "ida": "2027-05-10",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1343,
+  "preco": 1137,
   "ref": 1188,
-  "visto": "2026-12-15",
-  "volta": "2027-04-15"
+  "visto": "2026-12-16",
+  "volta": "2027-05-17"
  },
  "BH|NQZ|2026-12": {
   "cia": "Azul, LATAM e Turkish Airlines",
@@ -4815,23 +5333,42 @@
   "volta": "2027-03-10"
  },
  "BH|NVT|2027-04": {
-  "cia": "Gol",
+  "cia": "LATAM",
   "codigo": "NVT",
-  "desconto": 0.025,
+  "desconto": -0.03,
   "destino": "Navegantes",
   "dias_hist": 57,
-  "duracao": 215,
-  "ida": "2027-04-01",
+  "duracao": 200,
+  "ida": "2027-04-29",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 651,
+  "preco": 688,
   "ref": 668,
-  "visto": "2026-12-15",
-  "volta": "2027-04-07"
+  "visto": "2026-12-16",
+  "volta": "2027-05-05"
+ },
+ "BH|NVT|2027-05": {
+  "cia": "Gol",
+  "codigo": "NVT",
+  "desconto": -0.03,
+  "destino": "Navegantes",
+  "dias_hist": 57,
+  "duracao": 215,
+  "ida": "2027-05-03",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 2,
+  "preco": 688,
+  "ref": 668,
+  "visto": "2026-12-16",
+  "volta": "2027-05-10"
  },
  "BH|OPS|2027-01": {
   "cia": "Gol",
@@ -4874,21 +5411,21 @@
  "BH|OPS|2027-03": {
   "cia": "LATAM",
   "codigo": "OPS",
-  "desconto": 0.071,
+  "desconto": 0.06,
   "destino": "Sinop",
   "dias_hist": 57,
   "duracao": 295,
-  "ida": "2027-03-14",
+  "ida": "2027-03-21",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1174,
+  "preco": 1188,
   "ref": 1264,
-  "visto": "2026-12-15",
-  "volta": "2027-03-20"
+  "visto": "2026-12-16",
+  "volta": "2027-03-30"
  },
  "BH|OPS|2027-04": {
   "cia": "LATAM",
@@ -4908,6 +5445,25 @@
   "ref": 1264,
   "visto": "2026-12-15",
   "volta": "2027-04-09"
+ },
+ "BH|OPS|2027-05": {
+  "cia": "LATAM",
+  "codigo": "OPS",
+  "desconto": 0.06,
+  "destino": "Sinop",
+  "dias_hist": 57,
+  "duracao": 285,
+  "ida": "2027-05-06",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1188,
+  "ref": 1264,
+  "visto": "2026-12-16",
+  "volta": "2027-05-13"
  },
  "BH|ORD|2027-01": {
   "cia": "Avianca e Gol",
@@ -5087,7 +5643,7 @@
   "destino": "Pelotas",
   "dias_hist": 56,
   "duracao": 310,
-  "ida": "2027-04-01",
+  "ida": "2027-04-03",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
@@ -5096,8 +5652,8 @@
   "paradas": 1,
   "preco": 784,
   "ref": 724,
-  "visto": "2026-12-15",
-  "volta": "2027-04-08"
+  "visto": "2026-12-16",
+  "volta": "2027-04-10"
  },
  "BH|PMW|2027-01": {
   "cia": "Azul",
@@ -5140,20 +5696,20 @@
  "BH|PMW|2027-03": {
   "cia": "Azul",
   "codigo": "PMW",
-  "desconto": 0.007,
+  "desconto": 0.26,
   "destino": "Palmas",
   "dias_hist": 57,
   "duracao": 120,
   "ida": "2027-03-18",
-  "motivo": "Dentro do normal para a rota",
+  "motivo": "Abaixo da mediana do histórico",
   "nacional": true,
-  "nivel": "normal",
+  "nivel": "bom",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 0,
-  "preco": 974,
+  "preco": 726,
   "ref": 981,
-  "visto": "2026-12-15",
+  "visto": "2026-12-16",
   "volta": "2027-03-24"
  },
  "BH|PMW|2027-04": {
@@ -5174,6 +5730,25 @@
   "ref": 981,
   "visto": "2026-12-15",
   "volta": "2027-04-07"
+ },
+ "BH|PMW|2027-05": {
+  "cia": "Azul",
+  "codigo": "PMW",
+  "desconto": 0.149,
+  "destino": "Palmas",
+  "dias_hist": 57,
+  "duracao": 120,
+  "ida": "2027-05-29",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 835,
+  "ref": 981,
+  "visto": "2026-12-16",
+  "volta": "2027-06-05"
  },
  "BH|PNZ|2027-01": {
   "cia": "LATAM",
@@ -5252,23 +5827,23 @@
   "volta": "2027-04-07"
  },
  "BH|PNZ|2027-05": {
-  "cia": "LATAM",
+  "cia": "Gol",
   "codigo": "PNZ",
-  "desconto": -0.03,
+  "desconto": 0.03,
   "destino": "Petrolina",
   "dias_hist": 57,
-  "duracao": 655,
-  "ida": "2027-05-03",
+  "duracao": 325,
+  "ida": "2027-05-06",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1256,
+  "paradas": 2,
+  "preco": 1183,
   "ref": 1219,
-  "visto": "2026-12-15",
-  "volta": "2027-05-10"
+  "visto": "2026-12-16",
+  "volta": "2027-05-12"
  },
  "BH|POA|2027-01": {
   "cia": "LATAM",
@@ -5290,23 +5865,23 @@
   "volta": "2027-02-07"
  },
  "BH|POA|2027-02": {
-  "cia": "Azul e LATAM",
+  "cia": "LATAM",
   "codigo": "POA",
-  "desconto": -0.038,
+  "desconto": -0.114,
   "destino": "Porto Alegre",
   "dias_hist": 66,
-  "duracao": 140,
-  "ida": "2027-02-11",
+  "duracao": 135,
+  "ida": "2027-02-14",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 0,
-  "preco": 581,
+  "preco": 624,
   "ref": 560,
-  "visto": "2026-12-10",
-  "volta": "2027-02-17"
+  "visto": "2026-12-16",
+  "volta": "2027-02-20"
  },
  "BH|POA|2027-03": {
   "cia": "Azul",
@@ -5347,23 +5922,23 @@
   "volta": "2027-04-10"
  },
  "BH|POA|2027-05": {
-  "cia": "LATAM",
+  "cia": "Azul",
   "codigo": "POA",
-  "desconto": -0.064,
+  "desconto": -0.114,
   "destino": "Porto Alegre",
   "dias_hist": 66,
-  "duracao": 340,
-  "ida": "2027-05-10",
+  "duracao": 140,
+  "ida": "2027-05-02",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 596,
+  "paradas": 0,
+  "preco": 624,
   "ref": 560,
-  "visto": "2026-12-10",
-  "volta": "2027-05-16"
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|PRG|2027-01": {
   "cia": "Gol e KLM",
@@ -5442,23 +6017,23 @@
   "volta": "2027-02-15"
  },
  "BH|PVH|2027-03": {
-  "cia": "LATAM",
+  "cia": "Azul",
   "codigo": "PVH",
-  "desconto": 0.028,
+  "desconto": 0.319,
   "destino": "Porto Velho",
   "dias_hist": 57,
-  "duracao": 405,
-  "ida": "2027-03-27",
-  "motivo": "Dentro do normal para a rota",
+  "duracao": 220,
+  "ida": "2027-03-06",
+  "motivo": "Muito abaixo da mediana do histórico",
   "nacional": true,
-  "nivel": "normal",
+  "nivel": "otimo",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1632,
+  "paradas": 0,
+  "preco": 1144,
   "ref": 1679,
-  "visto": "2026-12-15",
-  "volta": "2027-04-03"
+  "visto": "2026-12-16",
+  "volta": "2027-03-13"
  },
  "BH|PVH|2027-04": {
   "cia": "LATAM",
@@ -5480,23 +6055,23 @@
   "volta": "2027-05-08"
  },
  "BH|PVH|2027-05": {
-  "cia": "Gol e LATAM",
+  "cia": "Azul",
   "codigo": "PVH",
-  "desconto": 0.129,
+  "desconto": 0.319,
   "destino": "Porto Velho",
   "dias_hist": 57,
-  "duracao": 330,
-  "ida": "2027-05-06",
-  "motivo": "Dentro do normal para a rota",
+  "duracao": 220,
+  "ida": "2027-05-01",
+  "motivo": "Muito abaixo da mediana do histórico",
   "nacional": true,
-  "nivel": "normal",
+  "nivel": "otimo",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1462,
+  "paradas": 0,
+  "preco": 1144,
   "ref": 1679,
-  "visto": "2026-12-10",
-  "volta": "2027-05-12"
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|RAO|2027-01": {
   "cia": "LATAM",
@@ -5520,21 +6095,21 @@
  "BH|RAO|2027-02": {
   "cia": "LATAM",
   "codigo": "RAO",
-  "desconto": 0.3,
+  "desconto": 0.242,
   "destino": "Ribeirão Preto",
   "dias_hist": 57,
-  "duracao": 295,
-  "ida": "2027-02-25",
-  "motivo": "Muito abaixo da mediana do histórico",
+  "duracao": 415,
+  "ida": "2027-02-18",
+  "motivo": "Abaixo da mediana do histórico",
   "nacional": true,
-  "nivel": "otimo",
+  "nivel": "bom",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 596,
+  "preco": 646,
   "ref": 852,
-  "visto": "2026-12-10",
-  "volta": "2027-03-03"
+  "visto": "2026-12-16",
+  "volta": "2027-02-24"
  },
  "BH|RAO|2027-03": {
   "cia": "LATAM",
@@ -6072,6 +6647,222 @@
   "visto": "2026-12-15",
   "volta": "2027-04-07"
  },
+ "BH|RAO|2027-05": {
+  "cia": "LATAM",
+  "codigo": "RAO",
+  "desconto": 0.404,
+  "destino": "Ribeirão Preto",
+  "dias_hist": 57,
+  "duracao": 495,
+  "google": {
+   "data": "2026-12-16",
+   "hist": [
+    [
+     1793415600,
+     852
+    ],
+    [
+     1793502000,
+     852
+    ],
+    [
+     1793588400,
+     852
+    ],
+    [
+     1793674800,
+     852
+    ],
+    [
+     1793761200,
+     852
+    ],
+    [
+     1793847600,
+     852
+    ],
+    [
+     1793934000,
+     852
+    ],
+    [
+     1794020400,
+     852
+    ],
+    [
+     1794106800,
+     852
+    ],
+    [
+     1794193200,
+     852
+    ],
+    [
+     1794279600,
+     852
+    ],
+    [
+     1794366000,
+     852
+    ],
+    [
+     1794452400,
+     852
+    ],
+    [
+     1794538800,
+     852
+    ],
+    [
+     1794625200,
+     852
+    ],
+    [
+     1794711600,
+     852
+    ],
+    [
+     1794798000,
+     852
+    ],
+    [
+     1794884400,
+     852
+    ],
+    [
+     1794970800,
+     852
+    ],
+    [
+     1795057200,
+     852
+    ],
+    [
+     1795143600,
+     789
+    ],
+    [
+     1795230000,
+     1068
+    ],
+    [
+     1795316400,
+     1068
+    ],
+    [
+     1795402800,
+     1068
+    ],
+    [
+     1795489200,
+     1068
+    ],
+    [
+     1795575600,
+     805
+    ],
+    [
+     1795662000,
+     501
+    ],
+    [
+     1795748400,
+     483
+    ],
+    [
+     1795834800,
+     761
+    ],
+    [
+     1795921200,
+     761
+    ],
+    [
+     1796007600,
+     500
+    ],
+    [
+     1796094000,
+     727
+    ],
+    [
+     1796180400,
+     727
+    ],
+    [
+     1796266800,
+     928
+    ],
+    [
+     1796353200,
+     893
+    ],
+    [
+     1796439600,
+     777
+    ],
+    [
+     1796526000,
+     811
+    ],
+    [
+     1796612400,
+     802
+    ],
+    [
+     1796698800,
+     839
+    ],
+    [
+     1796785200,
+     883
+    ],
+    [
+     1796871600,
+     776
+    ],
+    [
+     1796958000,
+     777
+    ],
+    [
+     1797044400,
+     830
+    ],
+    [
+     1797130800,
+     619
+    ],
+    [
+     1797217200,
+     619
+    ],
+    [
+     1797303600,
+     647
+    ],
+    [
+     1797390000,
+     508
+    ]
+   ],
+   "max": 1600,
+   "min": 730,
+   "nivel": "low",
+   "preco": 508
+  },
+  "ida": "2027-05-01",
+  "motivo": "Muito abaixo da mediana do histórico",
+  "nacional": true,
+  "nivel": "otimo",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 508,
+  "ref": 852,
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
+ },
  "BH|RBR|2027-01": {
   "cia": "Gol",
   "codigo": "RBR",
@@ -6113,10 +6904,10 @@
  "BH|RBR|2027-03": {
   "cia": "LATAM",
   "codigo": "RBR",
-  "desconto": 0.065,
+  "desconto": -0.032,
   "destino": "Rio Branco",
   "dias_hist": 57,
-  "duracao": 630,
+  "duracao": 540,
   "ida": "2027-03-18",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
@@ -6124,10 +6915,10 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1933,
+  "preco": 2135,
   "ref": 2068,
-  "visto": "2026-12-15",
-  "volta": "2027-03-25"
+  "visto": "2026-12-16",
+  "volta": "2027-03-24"
  },
  "BH|RBR|2027-04": {
   "cia": "LATAM",
@@ -6147,6 +6938,25 @@
   "ref": 2068,
   "visto": "2026-12-15",
   "volta": "2027-04-09"
+ },
+ "BH|RBR|2027-05": {
+  "cia": "Gol e LATAM",
+  "codigo": "RBR",
+  "desconto": 0.005,
+  "destino": "Rio Branco",
+  "dias_hist": 57,
+  "duracao": 340,
+  "ida": "2027-05-06",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 2058,
+  "ref": 2068,
+  "visto": "2026-12-16",
+  "volta": "2027-05-13"
  },
  "BH|REC|2027-01": {
   "cia": "Azul",
@@ -6168,23 +6978,23 @@
   "volta": "2027-02-08"
  },
  "BH|REC|2027-02": {
-  "cia": "Azul e Gol",
+  "cia": "Azul",
   "codigo": "REC",
-  "desconto": -0.248,
+  "desconto": -0.014,
   "destino": "Recife",
   "dias_hist": 66,
-  "duracao": 365,
-  "ida": "2027-02-25",
+  "duracao": 145,
+  "ida": "2027-02-18",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1515,
+  "paradas": 0,
+  "preco": 1231,
   "ref": 1214,
-  "visto": "2026-12-15",
-  "volta": "2027-03-04"
+  "visto": "2026-12-16",
+  "volta": "2027-02-27"
  },
  "BH|REC|2027-03": {
   "cia": "Gol",
@@ -6223,6 +7033,25 @@
   "ref": 1214,
   "visto": "2026-12-15",
   "volta": "2027-04-08"
+ },
+ "BH|REC|2027-05": {
+  "cia": "Azul",
+  "codigo": "REC",
+  "desconto": -0.107,
+  "destino": "Recife",
+  "dias_hist": 66,
+  "duracao": 145,
+  "ida": "2027-05-01",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 1344,
+  "ref": 1214,
+  "visto": "2026-12-16",
+  "volta": "2027-05-08"
  },
  "BH|SAN|2027-01": {
   "cia": "COPA",
@@ -6626,7 +7455,7 @@
  "BH|SJK|2027-05": {
   "cia": "Gol",
   "codigo": "SJK",
-  "desconto": -0.078,
+  "desconto": -0.174,
   "destino": "São José dos Campos",
   "dias_hist": 57,
   "duracao": 235,
@@ -6637,9 +7466,9 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 981,
+  "preco": 1068,
   "ref": 910,
-  "visto": "2026-12-12",
+  "visto": "2026-12-16",
   "volta": "2027-06-04"
  },
  "BH|SLZ|2027-01": {
@@ -6700,23 +7529,42 @@
   "volta": "2027-03-13"
  },
  "BH|SLZ|2027-04": {
-  "cia": "Gol",
+  "cia": "Azul",
   "codigo": "SLZ",
-  "desconto": -0.222,
+  "desconto": -0.214,
   "destino": "São Luís",
   "dias_hist": 66,
-  "duracao": 280,
-  "ida": "2027-04-01",
+  "duracao": 165,
+  "ida": "2027-04-24",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1333,
+  "paradas": 0,
+  "preco": 1324,
   "ref": 1090,
-  "visto": "2026-12-15",
-  "volta": "2027-04-07"
+  "visto": "2026-12-16",
+  "volta": "2027-05-01"
+ },
+ "BH|SLZ|2027-05": {
+  "cia": "Azul",
+  "codigo": "SLZ",
+  "desconto": -0.151,
+  "destino": "São Luís",
+  "dias_hist": 66,
+  "duracao": 165,
+  "ida": "2027-05-13",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 1255,
+  "ref": 1090,
+  "visto": "2026-12-16",
+  "volta": "2027-05-19"
  },
  "BH|SSA|2027-01": {
   "cia": "Gol",
@@ -6778,7 +7626,7 @@
  "BH|SSA|2027-04": {
   "cia": "Gol",
   "codigo": "SSA",
-  "desconto": -0.175,
+  "desconto": -0.093,
   "destino": "Salvador",
   "dias_hist": 68,
   "duracao": 105,
@@ -6789,7 +7637,7 @@
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1132,
+  "preco": 1053,
   "ref": 963,
   "visto": "2026-12-16",
   "volta": "2027-05-07"
@@ -6797,21 +7645,21 @@
  "BH|SSA|2027-05": {
   "cia": "Gol",
   "codigo": "SSA",
-  "desconto": -0.08,
+  "desconto": -0.504,
   "destino": "Salvador",
   "dias_hist": 68,
-  "duracao": 105,
-  "ida": "2027-05-27",
+  "duracao": 250,
+  "ida": "2027-05-22",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
   "paradas": 1,
-  "preco": 1040,
+  "preco": 1448,
   "ref": 963,
-  "visto": "2026-12-15",
-  "volta": "2027-06-02"
+  "visto": "2026-12-16",
+  "volta": "2027-05-30"
  },
  "BH|STM|2027-01": {
   "cia": "Azul",
@@ -6852,23 +7700,23 @@
   "volta": "2027-02-24"
  },
  "BH|STM|2027-03": {
-  "cia": "LATAM",
+  "cia": "Azul",
   "codigo": "STM",
-  "desconto": -0.154,
+  "desconto": -0.008,
   "destino": "Santarém",
   "dias_hist": 57,
-  "duracao": 375,
-  "ida": "2027-03-14",
+  "duracao": 210,
+  "ida": "2027-03-04",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1643,
+  "paradas": 0,
+  "preco": 1435,
   "ref": 1424,
-  "visto": "2026-12-15",
-  "volta": "2027-03-21"
+  "visto": "2026-12-16",
+  "volta": "2027-03-10"
  },
  "BH|STM|2027-04": {
   "cia": "LATAM",
@@ -6888,6 +7736,25 @@
   "ref": 1424,
   "visto": "2026-12-15",
   "volta": "2027-04-10"
+ },
+ "BH|STM|2027-05": {
+  "cia": "LATAM",
+  "codigo": "STM",
+  "desconto": -0.098,
+  "destino": "Santarém",
+  "dias_hist": 57,
+  "duracao": 375,
+  "ida": "2027-05-03",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 1564,
+  "ref": 1424,
+  "visto": "2026-12-16",
+  "volta": "2027-05-11"
  },
  "BH|SYD|2027-01": {
   "cia": "LATAM, Qatar Airways e Virgin Australia",
@@ -7029,7 +7896,7 @@
   "destino": "Teresina",
   "dias_hist": 57,
   "duracao": 260,
-  "ida": "2027-04-03",
+  "ida": "2027-04-08",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
@@ -7038,8 +7905,27 @@
   "paradas": 1,
   "preco": 990,
   "ref": 910,
-  "visto": "2026-12-15",
-  "volta": "2027-04-10"
+  "visto": "2026-12-16",
+  "volta": "2027-04-15"
+ },
+ "BH|THE|2027-05": {
+  "cia": "Azul",
+  "codigo": "THE",
+  "desconto": -0.066,
+  "destino": "Teresina",
+  "dias_hist": 57,
+  "duracao": 150,
+  "ida": "2027-05-06",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 0,
+  "preco": 970,
+  "ref": 910,
+  "visto": "2026-12-16",
+  "volta": "2027-05-13"
  },
  "BH|UBN|2026-12": {
   "cia": "LATAM, Lufthansa e MIAT",
@@ -7061,23 +7947,23 @@
   "volta": "2026-12-23"
  },
  "BH|UDI|2027-01": {
-  "cia": "Gol",
+  "cia": "Azul",
   "codigo": "UDI",
-  "desconto": -0.123,
+  "desconto": -0.547,
   "destino": "Uberlândia",
   "dias_hist": 57,
-  "duracao": 220,
-  "ida": "2027-01-14",
+  "duracao": 95,
+  "ida": "2027-01-07",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 840,
+  "paradas": 0,
+  "preco": 1157,
   "ref": 748,
-  "visto": "2026-12-15",
-  "volta": "2027-01-20"
+  "visto": "2026-12-16",
+  "volta": "2027-01-15"
  },
  "BH|UDI|2027-02": {
   "cia": "Azul",
@@ -7135,6 +8021,25 @@
   "ref": 748,
   "visto": "2026-12-15",
   "volta": "2027-05-01"
+ },
+ "BH|UDI|2027-05": {
+  "cia": "LATAM",
+  "codigo": "UDI",
+  "desconto": 0.016,
+  "destino": "Uberlândia",
+  "dias_hist": 57,
+  "duracao": 210,
+  "ida": "2027-05-06",
+  "motivo": "Dentro do normal para a rota",
+  "nacional": true,
+  "nivel": "normal",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 736,
+  "ref": 748,
+  "visto": "2026-12-16",
+  "volta": "2027-05-12"
  },
  "BH|USH|2027-01": {
   "cia": "Gol",
@@ -7346,23 +8251,23 @@
   "volta": "2027-03-14"
  },
  "BH|VIX|2027-01": {
-  "cia": "Azul e Gol",
+  "cia": "Azul",
   "codigo": "VIX",
-  "desconto": -0.376,
+  "desconto": -0.301,
   "destino": "Vitória",
   "dias_hist": 57,
-  "duracao": 60,
-  "ida": "2027-01-11",
+  "duracao": 65,
+  "ida": "2027-01-10",
   "motivo": "Dentro do normal para a rota",
   "nacional": true,
   "nivel": "normal",
   "origem": "BH",
   "pais": "Brasil",
-  "paradas": 1,
-  "preco": 1610,
+  "paradas": 0,
+  "preco": 1522,
   "ref": 1170,
-  "visto": "2026-12-15",
-  "volta": "2027-01-20"
+  "visto": "2026-12-16",
+  "volta": "2027-01-19"
  },
  "BH|VIX|2027-02": {
   "cia": "Gol",
@@ -7918,6 +8823,25 @@
   "ref": 1170,
   "visto": "2026-12-15",
   "volta": "2027-04-07"
+ },
+ "BH|VIX|2027-05": {
+  "cia": "Gol",
+  "codigo": "VIX",
+  "desconto": 0.251,
+  "destino": "Vitória",
+  "dias_hist": 57,
+  "duracao": 210,
+  "ida": "2027-05-06",
+  "motivo": "Abaixo da mediana do histórico",
+  "nacional": true,
+  "nivel": "bom",
+  "origem": "BH",
+  "pais": "Brasil",
+  "paradas": 1,
+  "preco": 876,
+  "ref": 1170,
+  "visto": "2026-12-16",
+  "volta": "2027-05-12"
  },
  "BH|YQB|2026-12": {
   "cia": "Air Canada, Azul e LATAM",
