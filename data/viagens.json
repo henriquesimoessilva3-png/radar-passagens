@@ -298,10 +298,10 @@
    "viagem": "Isla Mujeres e Costa Mujeres (abril/2027)"
   }
  ],
- "atualizado": "2026-12-25 13:38",
+ "atualizado": "2026-12-26 12:44",
  "itens": {
   "cancun-hotel": {
-   "atualizado": "2026-12-25",
+   "atualizado": "2026-12-26",
    "fonte": "Booking (levantamento de 25/11)",
    "hoteis": {
     "Beach Palace Cancun": {
@@ -335,10 +335,10 @@
      "visto": "2026-12-22"
     },
     "Dreams Sands Cancun": {
-     "avaliacoes": 8603,
+     "avaliacoes": 8618,
      "destaque": true,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXsMNhmK5SZ7BE4MCZhV5HEL9XsWcMmlne5YvCENbK2rt4hr3DfiwjmktNs63ayKuTF0nshLQ3BwinEeCrYHdiaiT4GIjG2eTx-XspcTlavSMuzjpCi5ydu0kpHHLIGAdEZbQ=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh4Fs-d0FpuG9738etHlRo7itMoe46W0YkNZ5Gwsm7Fq1xei_BkAxpx8ADYwQa6LbaOFIzGxtVdQrY8s57DUxlMCuCgSEqHoRHYc6rMPLloRlg7kPwXhretMQ3OdwjPl-klVNI=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.1373402,
       "longitude": -86.7525647
@@ -346,7 +346,8 @@
      "hist": {
       "2026-11-25": 14151,
       "2026-12-10": 10272,
-      "2026-12-11": 10458
+      "2026-12-11": 10458,
+      "2026-12-26": 10887
      },
      "link": "https://www.hyatt.com/dreams/en-US/dresc-dreams-sands-cancun?src=corp_lclb_google_seo_dresc&utm_source=google&utm_medium=organic&utm_campaign=lmr",
      "nota_booking": 8.0,
@@ -354,13 +355,13 @@
      "oferta": "",
      "regiao": "Punta Cancún",
      "token": "ChgI39v3lpK70syCARoLL2cvMXRnZnFrZmsQAQ",
-     "visto": "2026-12-11"
+     "visto": "2026-12-26"
     },
     "Fiesta Americana Villas Cancún": {
      "avaliacoes": 5521,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjB5uDMmybYqCmp7Om1RHQ6pVVmzejCVMg-UTL1rVBuNz2c-4eoy9m_n_1ZqV625RcoGqtlBtrzSBeOft11irec2IShTzqLUPVhBQaIFEq-EgNcVoi0dRp-nMGZE0qFeJaWd0eJqQ=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVCKoQDMbBFqcLLzowqtGHNIv_XKovj5FaQLLljT7zxhc8QTn1hRTPuREU3vgKHALYfuYvQ3o6KV4ieDFJkBsxhyX7ELJZgTg8yaTFjErbYzRc1hWunnxLaIpGl2Gx2AJTxu09YQ=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.139466,
       "longitude": -86.75128
@@ -385,13 +386,14 @@
       "2026-12-20": 4010,
       "2026-12-22": 4356,
       "2026-12-23": 4033,
-      "2026-12-25": 3979
+      "2026-12-25": 3979,
+      "2026-12-26": 3979
      },
      "link": "https://www.fiestamericana.com/hoteles-y-resorts/fiesta-americana-cancun-villas",
      "nota_google": 4.5,
      "oferta": "Great Deal",
      "token": "ChcIiqSJq-DOraUlGgsvZy8xdGhtbTE1eBAB",
-     "visto": "2026-12-25"
+     "visto": "2026-12-26"
     },
     "Fiesta Condesa Americana Cancún": {
      "avaliacoes": 8248,
@@ -440,10 +442,10 @@
      "visto": "2026-12-23"
     },
     "Grand Park Royal Cancun": {
-     "avaliacoes": 24667,
+     "avaliacoes": 24677,
      "destaque": true,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbCuz-e2HBT8zqrpXrnejLjafAryRcctZ1quxkTW9CZe3wd-gNAluFr0aC-da4_Z6NiZZ8_yaH3jfj3SFwHYdMhY2HGj1R2GrD4KPlNQPrK1amSV3plEc1ZnnGWd1xASuG-Mo=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgJ2QbBgNJfBqLB8aecXsXkN1zwKQS4sQzVW4G5z5-N7-0_73ondsQWS3UaAgN-BkwCllOWNSzy3yE2CH7VCSUidbTNbCmFNgoGpmY4Y1qjLAzGAdnOkYGoMHra6OuDrTa97s8=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.1236543,
       "longitude": -86.75419649999999
@@ -466,15 +468,16 @@
       "2026-12-20": 10660,
       "2026-12-22": 11275,
       "2026-12-23": 11213,
-      "2026-12-25": 10321
+      "2026-12-25": 10321,
+      "2026-12-26": 10077
      },
      "link": "https://www.park-royalhotels.com/grand-park-royal-cancun.html?utm_medium=organic&utm_source=google&utm_campaign=google-my-business&utm_term=google-local&utm_id=parkroyal-grancancun",
      "nota_booking": 8.0,
      "nota_google": 4.7,
-     "oferta": "",
+     "oferta": "Deal",
      "regiao": "km 10,5",
      "token": "ChkI7dG6rMuX0L4JGg0vZy8xMWJ0bXF3Y3RnEAE",
-     "visto": "2026-12-25"
+     "visto": "2026-12-26"
     },
     "Hard Rock Hotel Cancun": {
      "avaliacoes": 30292,
@@ -522,10 +525,10 @@
      "visto": "2026-12-08"
     },
     "Hotel Emporio Cancún optional All-Inclusive": {
-     "avaliacoes": 9065,
+     "avaliacoes": 9117,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjuw0ks2408YYcDre0N6UAKqAACcbn8aos6XDbW0XJShL0usJZTIUkBaqxWu0SY9kSHaAM0KYwq9ZpIe1q2gPrKAKw3A7ehUUo0bG_l8iu5-fnic2zRhd2Z0irP1gWOwdxKCbQw=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSxemdr4cvk8SYZejPC1aFHF-c5W0Pg8Fd3xg7ua7VdrGG_VwdHd-NQ4Rju5ztD80yXzDjd4CzB4i8FVskRSCi5qOx2l2f-QWWJgd9_EpgD9rpMzskVqDhSSI9DNyDOs54zDiT=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.0731978,
       "longitude": -86.77652979999999
@@ -550,13 +553,14 @@
       "2026-12-20": 4721,
       "2026-12-22": 5039,
       "2026-12-23": 4941,
-      "2026-12-25": 4974
+      "2026-12-25": 4974,
+      "2026-12-26": 4755
      },
      "link": "https://hotelesemporio.com/hoteles/emporio-cancun/?partner=10956&utm_source=google&utm_medium=organic&utm_campaign=MyBusiness",
      "nota_google": 4.3,
      "oferta": "",
      "token": "ChgIs8bVrunR-N01GgwvZy8xcTYyOWtjdGIQAQ",
-     "visto": "2026-12-25"
+     "visto": "2026-12-26"
     },
     "Hotel NYX Cancun": {
      "avaliacoes": 8902,
@@ -593,13 +597,13 @@
      "visto": "2026-12-25"
     },
     "Hotel Riu Cancun": {
-     "avaliacoes": 11730,
+     "avaliacoes": 10018,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgrvFCU3Euc7relh3ohnRceqv2mCKf3YpdW2FMobCqh8PVCB9WZ5bfnYaKoI-CsH6IH-EJeMcoPXbgbWKLfPhHm58Yl6wdi4DPCXLKMHJdBgQq9kBo-3SKVm1gNbXhIHcJkeSjmwTlMaj4=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYrlsvp-d87Ol66bGOIFLjpOr8rtRdNuhQvMywntWOnn3hhKKdcDiV06uQQfNdFPbrkQQSNg6s0QIjWGF_dy_zWgqAkAD95q62GgUU4u4-K6vvit_sHnePcJOwqhQjC99k827vzw=s287-w287-h192-n-k-no-v1",
      "gps": {
-      "latitude": 21.1413291,
-      "longitude": -86.77216460000001
+      "latitude": 21.142827999999998,
+      "longitude": -86.77506699999999
      },
      "hist": {
       "2026-11-25": 12968,
@@ -621,13 +625,14 @@
       "2026-12-20": 11724,
       "2026-12-22": 12175,
       "2026-12-23": 11676,
-      "2026-12-25": 12321
+      "2026-12-25": 12321,
+      "2026-12-26": 12346
      },
-     "link": "https://www.riu.com/en/hotel/mexico/cancun/hotel-riu-palace-peninsula?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=XPE",
-     "nota_google": 4.5,
+     "link": "https://www.riu.com/en/hotel/mexico/cancun/hotel-riu-caribe?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=CRB",
+     "nota_google": 4.4,
      "oferta": "",
-     "token": "ChkI-qzGouz9wdVRGg0vZy8xMWJ0d2tiNmJ3EAE",
-     "visto": "2026-12-25"
+     "token": "ChoIltaqkf3SoOTLARoNL2cvMTFiYnJucjdkeBAB",
+     "visto": "2026-12-26"
     },
     "Hyatt Vivid Cancun": {
      "avaliacoes": 3424,
@@ -751,10 +756,10 @@
      "visto": "2026-12-05"
     },
     "Occidental Costa Cancún": {
-     "avaliacoes": 11458,
+     "avaliacoes": 11462,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDH9XByWKYyc7fxIlI4AL-iNIopomHXTKQ59cBq-Vda7lxqi3fMl-I0GC1_2_ACuV7K-3Tm27Fif3Y81Vo4twO5Et8TESTcpeHk5-KYg4GG6zQflNSjsxd39Vd9FhUf_NRgaoqdMo11QmM=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-HO3LxQfia1_u_G6mhOF79wIFmiKLeVAmRyA6-h9Pu4IDae3TbXe8447HRfriYpHA6xrgIFHg2_W249Eydv7J8Hfyxdu6MGgnOcebvOJo_f1GFfVe_c3W-ny-proWT9xjWYa91_Nyu_FW=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.145224499999998,
       "longitude": -86.7890364
@@ -778,19 +783,20 @@
       "2026-12-20": 6294,
       "2026-12-22": 7061,
       "2026-12-23": 7058,
-      "2026-12-25": 7047
+      "2026-12-25": 7047,
+      "2026-12-26": 6232
      },
      "link": "https://www.barcelo.com/es-mx/occidental-costa-cancun/?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=7378",
      "nota_google": 4.4,
      "oferta": "",
      "token": "ChgIjfy4zILjo4jsARoLL2cvMXRmZDgwc2QQAQ",
-     "visto": "2026-12-25"
+     "visto": "2026-12-26"
     },
     "Occidental Tucancún": {
-     "avaliacoes": 9604,
+     "avaliacoes": 9608,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLdz4bQvYlwhAHxaFV8q6WPP16m0cpb_QH1edjcLAD_dLcCg45ViRNV2lNbPd8mHjXw9RzxXMuyla2HmSMudLCt105rrtGCyObK2nJB5dJXVDMHdNnysDzqcGozgSu8UPajHE_3w=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9n6HfkINAAaqp7VSSly1N3LYAJav-ij_CoS9VC-jWV7nLYvaA4dshBD0wAY3KOFuPTxHMdP53C_T1ZlM4V_EwsoX6eiJVRF67ysG3MHhedBY0CRL80udXNWBiWFmN4Id5vOpV0g=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.1011502,
       "longitude": -86.76480140000001
@@ -806,13 +812,14 @@
       "2026-12-16": 7018,
       "2026-12-17": 7464,
       "2026-12-20": 6548,
-      "2026-12-23": 7375
+      "2026-12-23": 7375,
+      "2026-12-26": 6547
      },
      "link": "https://www.barcelo.com/en-us/occidental-tucancun/?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=7387",
      "nota_google": 4.3,
      "oferta": "",
      "token": "ChcIieimrLmN_IE3GgsvZy8xdGY1cjh0ahAB",
-     "visto": "2026-12-23"
+     "visto": "2026-12-26"
     },
     "Paradisus Cancun Resort": {
      "avaliacoes": 17883,
@@ -837,10 +844,10 @@
      "visto": "2026-12-15"
     },
     "Park Royal Beach Cancun": {
-     "avaliacoes": 20582,
+     "avaliacoes": 20625,
      "destaque": false,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-M4leJcVDUAX8-YsfgS5CE-zbPu29rwA0iBL50oRsQjqSCMzP3pv4qbKGuvLlm9mT35Uk92PjH2qti-7l1TR5MC9ejx4zAhUlo2LtDBX1oRCGQVIx908MvhDi6_OsVy3mYWOg=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiLKjr_9If3zPE6phqR9IviNfQHfd_35yMSMEyWB3SPd7qkr2BwWM5k7F_jPZO39Ht_HXJPNwI4GD22sJ18SmlBgEVbIaWtMYHXEE1stv1wE63-IoSPYY7ySPp8HJ_XXabXkql=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.1116582,
       "longitude": -86.7607488
@@ -857,13 +864,14 @@
       "2026-12-10": 7834,
       "2026-12-15": 7214,
       "2026-12-16": 7961,
-      "2026-12-17": 7933
+      "2026-12-17": 7933,
+      "2026-12-26": 7660
      },
      "link": "https://www.park-royalhotels.com/park-royal-beach-cancun.html?utm_medium=organic&utm_source=google&utm_campaign=google-my-business&utm_term=google-local&utm_id=parkroyal-beachcancun",
      "nota_google": 4.5,
-     "oferta": "",
+     "oferta": "Deal",
      "token": "ChgI5N-XyIm5lfq_ARoLL2cvMXRqODV4Y2YQAQ",
-     "visto": "2026-12-17"
+     "visto": "2026-12-26"
     },
     "Royal Select at Grand Park Royal": {
      "destaque": true,
@@ -917,10 +925,10 @@
      "visto": "2026-11-25"
     },
     "Sandos Cancun": {
-     "avaliacoes": 22674,
+     "avaliacoes": 22702,
      "destaque": false,
      "estrelas": 5,
-     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgdNx_oCCkpKG-jB5OzCbnCMGTX-_hWqxDg_SfW0V8O5YCkb7_g0GjTCsl39kl1F0fKqUHp4-mbmpxpjq6tS1vuGVVXMbk8pze5jJ9EQrPFjgYOA2jPYl5LreTtJIrpXHiwsQ0i=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wghslx25rtqqwghH5vtXgvLGO4or0bdxQ5MpU1E6aeBptNmrpkHKkWpgJgrecDcA2Op6CYjduZft3OzAwgapcheOspR4T4dnxJy7NHCs13ixFVfZyWJIoygbOT9LEsAgaIGBC1N=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.0910938,
       "longitude": -86.7691383
@@ -935,13 +943,14 @@
       "2026-12-19": 11726,
       "2026-12-20": 11726,
       "2026-12-22": 12108,
-      "2026-12-23": 11774
+      "2026-12-23": 11774,
+      "2026-12-26": 11868
      },
      "link": "https://www.sandos.com/sandos-cancun/cancun-mexico-resort-all-inclusive?utm_source=gmbcancun&utm_medium=localmap",
      "nota_google": 4.7,
      "oferta": "",
      "token": "ChkIgMq0qJfa0djDARoML2cvMTJocnc1cThrEAE",
-     "visto": "2026-12-23"
+     "visto": "2026-12-26"
     },
     "Secrets Mirabel Cancun Resort & Spa": {
      "avaliacoes": 1239,
@@ -980,10 +989,10 @@
      "visto": "2026-12-08"
     },
     "Sunscape Cancun": {
-     "avaliacoes": 8474,
+     "avaliacoes": 8479,
      "destaque": true,
      "estrelas": 4,
-     "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAefsHIYVZUhKcDqbXngS-cEbPpvL_eyU2MyCL4LBg51GnCT2_UisLm9_SZmps0T8snMRRR7USJXwZ9pE8OULBGuMK1SZMT5T899tLoEpQuUbb2Cw0gjlUVtNmlA7R2G-MVSnFpOQq7CH4yX7hKte3kJdN9nBw85UA3pO3oPGX-px7XUfDh5gjG=s287-w287-h192-n-k-no-v1",
+     "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAd3O0ypsc0B_VcUs53yV6IqdDSDFVhY7FMbrqyrpSZBggZHlqWxF9UEHpqSB74kCn4qcQKBwkENOkzm4anGY7he_djeBShkUdKN_6nsu9auROxMEqIq1dYi7946Sn4A_lwwjKyh4PtYr2tS-hL87FyyzpNGZTzhrfGKX7DBVzbGjrlMcavO-Jb=s287-w287-h192-n-k-no-v1",
      "gps": {
       "latitude": 21.120712299999997,
       "longitude": -86.75526239999999
@@ -999,7 +1008,8 @@
       "2026-12-15": 10157,
       "2026-12-17": 11384,
       "2026-12-19": 9746,
-      "2026-12-22": 10516
+      "2026-12-22": 10516,
+      "2026-12-26": 9597
      },
      "link": "https://www.hyatt.com/sunscape/en-US/sucun-sunscape-cancun-resort-spa?src=corp_lclb_google_seo_sucun&utm_source=google&utm_medium=organic&utm_campaign=lmr",
      "nota_booking": 8.5,
@@ -1007,7 +1017,7 @@
      "oferta": "Deal",
      "regiao": "Punta Cancún",
      "token": "ChcIxNqfgo2hybVNGgsvZy8xdGRnNDg3YxAB",
-     "visto": "2026-12-22"
+     "visto": "2026-12-26"
     },
     "Sunset Marina Resort & Yacht Club": {
      "avaliacoes": 3643,
@@ -1049,7 +1059,7 @@
      "visto": "2026-12-25"
     },
     "The Royal Sands by Holiday Inn Club Vacations": {
-     "avaliacoes": 5647,
+     "avaliacoes": 5648,
      "destaque": false,
      "estrelas": 4,
      "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3osRilfiJdoU4rTB1P7BrjsDQS0CqSDwWTWPSRx4YeZNPLd5nTraI2wKdXPYFHbwlGXb60yCt4dCXjUvNIWmtmu3Iymt10ni5jSsdT0iaXJddOgQ___1zHkdcA1Ko87deNDknCwHUfToI=s287-w287-h192-n-k-no-v1",
@@ -1068,13 +1078,14 @@
       "2026-12-17": 9424,
       "2026-12-19": 9953,
       "2026-12-22": 10569,
-      "2026-12-25": 9983
+      "2026-12-25": 9983,
+      "2026-12-26": 9597
      },
      "link": "https://www.holidayinnclub.com/explore-resorts/royal-sands-resort?utm_source=local&utm_medium=organic&utm_campaign=royal-sands-gmb-listing",
      "nota_google": 4.5,
      "oferta": "",
      "token": "ChcIr_Syutilx_MjGgsvZy8xdGgweW16NhAB",
-     "visto": "2026-12-25"
+     "visto": "2026-12-26"
     },
     "The Westin Lagunamar Ocean Resort Villas & Spa": {
      "avaliacoes": 8319,
@@ -1098,7 +1109,7 @@
    }
   },
   "cancun-voo": {
-   "atualizado": "2026-12-24",
+   "atualizado": "2026-12-26",
    "fonte": "Google Voos (levantamento de 25/11)",
    "google": {
     "faixa": [
@@ -1127,7 +1138,8 @@
     "2026-12-20": 6940,
     "2026-12-21": 6940,
     "2026-12-23": 6920,
-    "2026-12-24": 6912
+    "2026-12-24": 6912,
+    "2026-12-26": 6937
    },
    "opcoes": [
     {
@@ -1137,7 +1149,7 @@
      ],
      "duracao": 1355,
      "paradas": 2,
-     "preco": 6912
+     "preco": 6937
     },
     {
      "cias": [
@@ -1146,7 +1158,16 @@
      ],
      "duracao": 1355,
      "paradas": 2,
-     "preco": 6912
+     "preco": 6937
+    },
+    {
+     "cias": [
+      "Avianca",
+      "Gol"
+     ],
+     "duracao": 1355,
+     "paradas": 2,
+     "preco": 7563
     },
     {
      "cias": [
@@ -1155,7 +1176,7 @@
      ],
      "duracao": 1100,
      "paradas": 2,
-     "preco": 7280
+     "preco": 7573
     },
     {
      "cias": [
@@ -1163,15 +1184,7 @@
      ],
      "duracao": 636,
      "paradas": 1,
-     "preco": 8183
-    },
-    {
-     "cias": [
-      "COPA"
-     ],
-     "duracao": 657,
-     "paradas": 1,
-     "preco": 8183
+     "preco": 8213
     }
    ]
   },
